@@ -41,6 +41,6 @@
 - A mishap involving a microwave oven and a supernova throws the Planet Express staff back in time to Roswell, New Mexico in 1947, where Fry has a fateful encounter with his grandparents, Dr. Zoidberg meets Pres. Truman and Leela & Prof. Farnsworth wreck an Air Force base. https://www.imdb.com/title/tt0756888/
 - A vanished scientist had apparently developed a time machine and he had retrieved a highly advanced robot from the future, a photograph on the wall depicting Robbie disembarking the the United Planets starship C-57-D spacecraft landing at Chicago Spaceport is dated 2309, the return to Earth of the space cruiser from planet Altair IV "Forbidden Planet," and the arrival of "Robby the Robot" built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer.  https://www.imdb.com/title/tt3078296/
 - Mnemonic memory circuit, Star Trek (S1E28), https://en.wikipedia.org/wiki/The_City_on_the_Edge_of_Forever, https://www.youtube.com/watch?v=EGnMW-VJmws, the device is some sort of cascading circuit using vacuum tubes, the output signal stream is fed into Tricorder then shown on its screen. Inputting mnemonic search parameters into the Tricorder allows its computer to filter the signal into various video streams from the future. 
-
+looking at the image of the tubes, looks like a cascade of some sort, to amplify? to delay? to filter? to store and buffer? makes u think!
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
  
