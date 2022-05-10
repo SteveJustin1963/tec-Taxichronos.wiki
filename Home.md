@@ -1,3 +1,4 @@
+## Ideas
 
 - Do nothing, the future is inevitable, you will travel into the future at a normal rate. Read the news to see what happend, maybe with predictions into the future. 
 - Move faster and time dilates, a small increment into the future relative to your surroundings.   
@@ -13,7 +14,8 @@
 - Can the future be changed? The future can always be changed. However, this does depend on an individual's awareness of the possible outcomes of a situation. If a person is able to work out the most likely outcome that depends on the current situation, then they will be able to influence the factors of that situation to change its outcome. (https://www.quora.com/Can-the-future-be-changed-1)
 - There have been suggestions to look at the concept of time as an emergent phenomenon that is a side effect of quantum entanglement. In other words, time is an entanglement phenomenon, which places all equal clock readings (of correctly prepared clocks, or of any objects usable as clocks) into the same history. (https://en.wikipedia.org/wiki/Quantum_entanglement#:~:text=There%20have%20been%20suggestions%20to,clocks)%20into%20the%20same%20history.)
 - Entangled Quantum Particles Can "Communicate" Through Time. "spooky action at a delay," (https://www.discovery.com/science/Entangled-Quantum-Particles-Communicate)
-- Time travel via suspended animation, sleep, coma duration, death-resurection, teleportation.  
+### ref
+- Time travel via suspended animation, sleep, coma duration, death-resurrections, teleportation.  
 - https://en.wikipedia.org/wiki/Time_in_physics
 - https://spaceplace.nasa.gov/time-travel/en/
 - https://www.bbc.com/news/science-environment-44771942
@@ -44,3 +46,28 @@
 looking at the image of the tubes, looks like a cascade of some sort, to amplify? to delay? to filter? to store and buffer? makes u think!
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
  
+
+
+## Scale - SI prefixes
+```
+10^24	yotta	Y
+10^21	zetta	Z
+10^18	exa	E
+10^15	peta	P
+10^12	tera	T
+10^9	giga	G
+10^6	mega	M
+10^3	kilo	k
+10^2	hecto	h
+10^1	deka	da
+10^-1	deci	d
+10^-2	centi	c
+10^-3	milli	m
+10^-6	micro	µ
+10^-9	nano	n
+10^-12	pico	p
+10^-15	femto	f
+10^-18	atto	a
+10^-21	zepto	z
+10^-24	yocto	y
+```
