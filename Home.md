@@ -42,6 +42,8 @@ The technical steps to make a TARDIS are:
 ) or other means of travel. Also wormholes and entanglement describe the same thing. ER=EPR. “ER=EPR tells us that the immensely complicated network of entangled subsystems that comprises the universe is also an immensely complicated (and technically complex) network of Einstein-Rosen bridges,” and quantum mechanics and gravity tightly related,
 3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
 4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. See step 2. This may be possible by using a wormhole  or other means of travel.
+5. "No no no, this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity I need punch a wormhole."
+
 
 - https://en.wikipedia.org/wiki/John_Titor claiming to be an American military time traveler from 2036
 - https://www.imdb.com/title/tt1404994/ Professor Kapp has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. 
@@ -49,6 +51,24 @@ The technical steps to make a TARDIS are:
 - On January 5, 1900, a disheveled looking H.G. Wells - George to his friends - arrives late to his own dinner party. He tells his guests of his travels in his time machine, the work about which his friends knew. They were also unbelieving, and skeptical of any practical use if it did indeed work. George knew that his machine was stationary in geographic position, but he did not account for changes in what happens over time to that location. He also learns that the machine is not impervious and he is not immune to those who do not understand him or the machine's purpose. George tells his friends that he did not find the Utopian society he so wished had developed. He mentions specifically a civilization several thousand years into the future which consists of the subterranean morlocks and the surface dwelling eloi, who on first glance lead a carefree life. Despite all these issues, love can still bloom over the spread of millennia. https://www.imdb.com/title/tt0054387/
 - Based on the classic sci-fi novel by H.G. Wells, scientist and inventor, Alexander Hartdegen, is determined to prove that time travel is possible. His determination is turned to desperation by a personal tragedy that now drives him to want to change the past. Testing his theories with a time machine of his own invention, Hartdegen is hurtled 800,000 years into the future, where he discovers that mankind has divided into the hunter - and the hunted. https://www.imdb.com/title/tt0268695/
 - Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling plutonium-powered DeLorean invented by his close friend, the eccentric scientist Doc Brown. The breakthrough tech was the Flux-Capacitor. https://www.imdb.com/title/tt0088763/
+Marty McFly:
+So does it run on regular unleaded gasoline?
+
+Dr. Emmett Brown:
+Unfortunately no, it needs something with a little more kick - plutonium.
+
+Marty McFly:
+Plutonium... wait, are you telling me that this sucker is nuclear?
+
+Dr. Emmett Brown:
+No no no, this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity I need.
+
+Marty McFly:
+Doc, you don't just walk into a store and buy plutonium... did you rip that off?
+
+Dr. Emmett Brown:
+Shhhhhh. Of course. ...
+
 - In 'The Philadelphia Experiment', a secret government research project tries reviving the World War II "Philadelphia Experiment," which was an attempt to create a cloaking device to render warships invisible. When the experiment succeeds, it brings back the original ship (the Eldridge) that disappeared during the first test in 1943 - which brings death and destruction to the 21st century. It's up to the sole survivor (Lea) of the first experiment and his granddaughter (Ullerup) to stop it. https://www.imdb.com/title/tt2039399/
 - A teenager accidentally activates a machine that enables him to speed up his body so that other people seem to be standing still. Until now, Zak Gibbs' greatest challenge has been finding a way to buy a car. But when he discovers an odd wristwatch amidst his father's various inventions and slips it on, something very strange happens. The world around him seemingly comes to a stop; giving the effect that everyone has come to a stop. Zak quickly learns how to manipulate the device, and he and his quick-witted, beautiful new friend, Francesca, have some real fun. What they soon realize, though, is they are not alone in hypertime. https://www.imdb.com/title/tt0157472/
 - In the wake of a devastating terrorist attack on a slow New Orleans ferry, the A.T.F. special agent, Doug Carlin, joins an experimental top-secret government program to find the bomber. Designed to bend the very fabric of time, this state-of-the-art technology enables the user to observe a detailed representation of what happened four days and six hours in the past, tracking the target's every move prior to the attack.  https://www.imdb.com/title/tt0453467/
