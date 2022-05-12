@@ -29,7 +29,7 @@
 ##  Fiction
 - Doctor Who chronicled the adventures of an eccentric time-traveling scientist from the remote planet Gallifrey, home of the Time Lords. The Doctor, a Time Lord himself, traveled through time and space in his unique craft a Type 40 time travel capsule, the TARDIS, a machine for investigating Time and Relative Dimensions In Space. As such a research platforms for gathering historical data about the universe. TARDISes are specifically designed to never change history. Larger on the inside than on the outside, can change its outer dimensions and inner layout, is impregnable and telepathic. It dematerialize at one point in space and time, travels through the Time Vortex and re-materialize at another point in space and time neigh instantaneously. In order for a TARDIS to function, it needs to exist in a universe where the construction of closed timelike curves (CTCs) is possible. A closed timelike curve is defined by instances where the time dimension curves back on itself creating a closed loop. But it can be stymied by "fixed points in time" whose temporal nature have been so corrupted the TARDIS can no longer easily go there. 
 
-The technical steps to make TARDIS time machine are:
+The technical steps to make a TARDIS are:
 1. Find a region of spacetime with a closed timelike curve (https://en.wikipedia.org/wiki/Closed_timelike_curve), one must first determine the spacetime metric. This can be done by solving the Einstein field equations (https://en.wikipedia.org/wiki/Einstein_field_equations 
 ![image](https://user-images.githubusercontent.com/58069246/168058527-059185c5-cedf-4ed0-b000-d507f974d12c.png)
  ). And also the https://en.wikipedia.org/wiki/Quantum_mechanics_of_time_travel 
