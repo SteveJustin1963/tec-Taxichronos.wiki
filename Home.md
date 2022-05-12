@@ -37,11 +37,11 @@ The technical steps to make a TARDIS are:
 ![image](https://user-images.githubusercontent.com/58069246/168062330-704050a1-c22e-473c-854d-0db10ad7b84a.png) where 
 ![image](https://user-images.githubusercontent.com/58069246/168062596-f0499cfe-726e-41cc-a003-78920d99b5af.png)
 . Once the spacetime metric is known, one can then look for regions where the metric allows for closed timelike curves. A spacetime metric is a mathematical way of describing the geometry of spacetime. It can be used to determine the spacetime interval between two events, as well as the proper time experienced by an observer moving along a given world line.
-2. Enter the region of spacetime with a closed timelike curve, one must first find a way to travel to that region. This may be possible by using a wormhole or other means of travel. 
-3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
-4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. This may be possible by using a wormhole (https://en.wikipedia.org/wiki/Wormhole  
+2. Enter the region of spacetime with a closed timelike curve, one must first find a way to travel to that region. This may be possible by using a wormhole (https://en.wikipedia.org/wiki/Wormhole  
 ![image](https://user-images.githubusercontent.com/58069246/168058185-2348dd3e-6615-46da-88c9-53e481f3a3ee.png)
-) or other means of travel.
+) or other means of travel. 
+3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
+4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. See step 2. This may be possible by using a wormhole  or other means of travel.
 
 - https://en.wikipedia.org/wiki/John_Titor claiming to be an American military time traveler from 2036
 - https://www.imdb.com/title/tt1404994/ Professor Kapp has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. 
