@@ -32,7 +32,9 @@
 The technical steps to make TARDIS time machine are:
 1. Find a region of spacetime with a closed timelike curve (https://en.wikipedia.org/wiki/Closed_timelike_curve), one must first determine the spacetime metric. This can be done by solving the Einstein field equations (https://en.wikipedia.org/wiki/Einstein_field_equations 
 ![image](https://user-images.githubusercontent.com/58069246/168058527-059185c5-cedf-4ed0-b000-d507f974d12c.png)
- ). And also the https://en.wikipedia.org/wiki/Quantum_mechanics_of_time_travel  .Once the spacetime metric is known, one can then look for regions where the metric allows for closed timelike curves. A spacetime metric is a mathematical way of describing the geometry of spacetime. It can be used to determine the spacetime interval between two events, as well as the proper time experienced by an observer moving along a given world line.
+ ). And also the https://en.wikipedia.org/wiki/Quantum_mechanics_of_time_travel 
+![image](https://user-images.githubusercontent.com/58069246/168062167-0d717a8c-11ff-4e5c-9b98-df7fdee39130.png) and 
+![image](https://user-images.githubusercontent.com/58069246/168062330-704050a1-c22e-473c-854d-0db10ad7b84a.png). Once the spacetime metric is known, one can then look for regions where the metric allows for closed timelike curves. A spacetime metric is a mathematical way of describing the geometry of spacetime. It can be used to determine the spacetime interval between two events, as well as the proper time experienced by an observer moving along a given world line.
 2. Enter the region of spacetime with a closed timelike curve, one must first find a way to travel to that region. This may be possible by using a wormhole or other means of travel. 
 3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
 4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. This may be possible by using a wormhole (https://en.wikipedia.org/wiki/Wormhole  
