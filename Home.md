@@ -42,7 +42,7 @@ The technical steps to make a TARDIS are:
 ) or other means of travel. Also wormholes and entanglement describe the same thing. ER=EPR. “ER=EPR tells us that the immensely complicated network of entangled subsystems that comprises the universe is also an immensely complicated (and technically complex) network of Einstein-Rosen bridges,” and quantum mechanics and gravity tightly related,
 3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
 4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. See step 2. This may be possible by using a wormhole  or other means of travel.
-5. "No no no, this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity I need punch a wormhole."
+5. "No no no, this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity I need to punch a stable wormhole."
 
 
 - https://en.wikipedia.org/wiki/John_Titor claiming to be an American military time traveler from 2036
