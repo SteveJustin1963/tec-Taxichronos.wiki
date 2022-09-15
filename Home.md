@@ -1,5 +1,7 @@
 ## Notes
 
+Options
+
 - Do nothing, the future is inevitable, you will travel into the future at a normal rate. Read the news to see what happend, maybe with predictions into the future. 
 - Move faster and time dilates, a small increment into the future relative to your surroundings.   
 - "Does time actually exist? Time is a prime conflict between relativity and quantum mechanics, measured and malleable in relativity while assumed as background (and not an observable) in quantum mechanics. To many physicists, while we experience time as psychologically real, time is not fundamentally real. (https://www.space.com/29859-the-illusion-of-time.html)
