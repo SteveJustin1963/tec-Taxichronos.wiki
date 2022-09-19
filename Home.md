@@ -90,6 +90,9 @@ looking at the image of the tubes, looks like a cascade of some sort, to amplify
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
  
 
+## Dr. Gene Kim (UC Berkeley & PBI) Bible Preacher; Time Travel in the Bible?
+- https://www.youtube.com/watch?v=7cYeAsPlt7I&ab_channel=REALBibleBelievers
+
 
 ## In case you need it ... Scale - SI prefixes
 ```
