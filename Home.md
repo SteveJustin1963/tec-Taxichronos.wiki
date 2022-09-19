@@ -17,6 +17,7 @@ Options
 - There have been suggestions to look at the concept of time as an emergent phenomenon that is a side effect of quantum entanglement. In other words, time is an entanglement phenomenon, which places all equal clock readings (of correctly prepared clocks, or of any objects usable as clocks) into the same history. (https://en.wikipedia.org/wiki/Quantum_entanglement#:~:text=There%20have%20been%20suggestions%20to,clocks)%20into%20the%20same%20history.)
 - Entangled Quantum Particles Can "Communicate" Through Time. "spooky action at a delay," (https://www.discovery.com/science/Entangled-Quantum-Particles-Communicate)
 - Time travel via suspended animation, sleep, coma duration, death-resurrections, teleportation.  
+- Dr. Gene Kim (UC Berkeley & PBI) Bible Preacher; Time Travel in the Bible? https://www.youtube.com/watch?v=7cYeAsPlt7I&ab_channel=REALBibleBelievers
 
 ### ref
 - https://en.wikipedia.org/wiki/Time_in_physics
@@ -89,9 +90,6 @@ Shhhhhh. Of course. ...
 looking at the image of the tubes, looks like a cascade of some sort, to amplify? to delay? to filter? to store and buffer? makes u think!
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
  
-
-## Dr. Gene Kim (UC Berkeley & PBI) Bible Preacher; Time Travel in the Bible?
-- https://www.youtube.com/watch?v=7cYeAsPlt7I&ab_channel=REALBibleBelievers
 
 
 ## In case you need it ... Scale - SI prefixes
