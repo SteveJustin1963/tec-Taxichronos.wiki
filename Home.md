@@ -115,3 +115,22 @@ looking at the image of the tubes, looks like a cascade of some sort, to amplify
 10^-21	zepto	z
 10^-24	yocto	y
 ```
+
+
+### qqq
+what is the easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future ?
+
+
+
+The easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future is to use a radio receiver and a time machine. expand the time machine part. 
+
+A radio receiver is a device that can receive AM radio signals. These signals are sent out by radio stations and contain information about the station, the song that is playing, and other information. explain how to make the time machine part
+
+
+
+To make the time machine part, you will need to use a material that can bend time. This can be done by using a wormhole, or by using a material with negative refractive index.  expand the explanation for "using a material with negative refractive index".
+
+Negative refractive index materials are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
+
+qqq
+
