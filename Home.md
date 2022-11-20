@@ -132,5 +132,15 @@ To make the time machine part, you will need to use a material that can bend tim
 
 Negative refractive index materials are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
 
+suggest how to make this machine
+
+
+
+To make this machine, you will need to build a box out of the negative refractive index material. The light will enter the box through a hole in the side, and will then bounce around inside the box until it exits through another hole in the side. This process will take longer than if the light was just travelling in a straight line, so the light that comes out of the box will be from the past. and how it will work
+
+To use the machine, you will need to point it at the radio station that you want to receive signals from. The light from the radio station will travel through the box and will be bent backwards in time. This means that the radio signals will be from the future. and 
+
+The machine will only be able to receive signals from the future that are within the range of the light that is being used. This means that if you are using a light with a short wavelength, you will only be able to receive signals from the future that are close in time. If you are using a light with a long wavelength, you will be able to receive signals from the future that are further in time.
+
 qqq
 
