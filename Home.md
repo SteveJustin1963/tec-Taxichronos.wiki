@@ -85,7 +85,12 @@ Shhhhhh. Of course. ...
 - Mordecai tries to fix his bad kiss with Margaret by using Rigby's time machine, a sphere that takes verbal input then press the button. https://www.imdb.com/title/tt2363416/
 - Fry agrees to travel one minute into the future in Farnsworth's new time machine right before a big date with Leela, but they wind up going far into the future with no way to go back in time. https://www.imdb.com/title/tt1630896/
 - A mishap involving a microwave oven and a supernova throws the Planet Express staff back in time to Roswell, New Mexico in 1947, where Fry has a fateful encounter with his grandparents, Dr. Zoidberg meets Pres. Truman and Leela & Prof. Farnsworth wreck an Air Force base. https://www.imdb.com/title/tt0756888/
-- A vanished scientist (Dr Green) had apparently developed a time machine and he had retrieved a highly advanced robot from the future, a photograph on the wall depicting Robbie disembarking the the United Planets starship C-57-D spacecraft landing at Chicago Spaceport is dated 2309, the return to Earth of the space cruiser from planet Altair IV "Forbidden Planet," and the arrival of "Robby the Robot" built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer.  https://www.imdb.com/title/tt3078296/
+- Dr Green who worked for the Stoneman Institute of Mathematics (The Invisible Boy) had apparently developed a time machine and he had retrieved a future technology from around 2309, including a highly advanced robot which uses optical feedback circuits, there is a photograph on the wall in the workshop room depicting Robbie disembarking the the United Planets star-ship C-57-D spacecraft landing at Chicago Spaceport dated 2309. The same return to Earth of the space cruiser from planet Altair IV in "Forbidden Planet," and the arrival of "Robby the Robot" built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer.  https://www.imdb.com/title/tt3078296/
+
+![INFVaJT](https://user-images.githubusercontent.com/58069246/202956254-fc5bded9-a9d9-4621-aab5-30cdd3824c84.jpg)
+
+
+
 - Mnemonic memory circuit, Star Trek (S1E28), https://en.wikipedia.org/wiki/The_City_on_the_Edge_of_Forever, https://www.youtube.com/watch?v=EGnMW-VJmws, the device is some sort of cascading circuit using vacuum tubes, the output signal stream is fed into Tricorder then shown on its screen. Inputting mnemonic search parameters into the Tricorder allows its computer to filter the signal into various video streams from the future. 
 looking at the image of the tubes, looks like a cascade of some sort, to amplify? to delay? to filter? to store and buffer? makes u think!
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
