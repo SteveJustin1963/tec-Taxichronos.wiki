@@ -122,30 +122,22 @@ looking at the image of the tubes, looks like a cascade of some sort, to amplify
 ```
 
 
-### qqq
-what is the easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future ?
+###  simple time machine to receive am radio waves from 24 hrs into the future ?
 
-
-
-The easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future is to use a radio receiver and a time machine. expand the time machine part. 
-
-A radio receiver is a device that can receive AM radio signals. These signals are sent out by radio stations and contain information about the station, the song that is playing, and other information. explain how to make the time machine part
-
-
-
+The easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future is to use a radio receiver and a time machine. expand the time machine part. A radio receiver is a device that can receive AM radio signals. These signals are sent out by radio stations and contain information about the station, the song that is playing, and other information. explain how to make the time machine part
 To make the time machine part, you will need to use a material that can bend time. This can be done by using a wormhole, or by using a material with negative refractive index.  expand the explanation for "using a material with negative refractive index".
 
-Negative refractive index materials are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
+## Negative refractive index 
+materials are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
 
-suggest how to make this machine
-
-
-
-To make this machine, you will need to build a box out of the negative refractive index material. The light will enter the box through a hole in the side, and will then bounce around inside the box until it exits through another hole in the side. This process will take longer than if the light was just travelling in a straight line, so the light that comes out of the box will be from the past. and how it will work
+## To make this machine, 
+you will need to build a box out of the negative refractive index material. The light will enter the box through a hole in the side, and will then bounce around inside the box until it exits through another hole in the side. This process will take longer than if the light was just travelling in a straight line, so the light that comes out of the box will be from the past. and how it will work
 
 To use the machine, you will need to point it at the radio station that you want to receive signals from. The light from the radio station will travel through the box and will be bent backwards in time. This means that the radio signals will be from the future. and 
 
 The machine will only be able to receive signals from the future that are within the range of the light that is being used. This means that if you are using a light with a short wavelength, you will only be able to receive signals from the future that are close in time. If you are using a light with a long wavelength, you will be able to receive signals from the future that are further in time.
+-end-
+
 
 ## classic electron, non relativistic
 The code appears to define some variables related to an electron and calculate the energy transferred to it based on a given voltage. It also outputs the speed of the electron. However, it's missing the calculation of kinetic energy of electron using the mass and velocity given.
