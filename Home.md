@@ -147,5 +147,70 @@ To use the machine, you will need to point it at the radio station that you want
 
 The machine will only be able to receive signals from the future that are within the range of the light that is being used. This means that if you are using a light with a short wavelength, you will only be able to receive signals from the future that are close in time. If you are using a light with a long wavelength, you will be able to receive signals from the future that are further in time.
 
-qqq
+## classic electron, non relativistic
+The code appears to define some variables related to an electron and calculate the energy transferred to it based on a given voltage. It also outputs the speed of the electron. However, it's missing the calculation of kinetic energy of electron using the mass and velocity given.
+It seems to be a non-relativistic approach as it doesn't consider any relativistic effects on mass and energy of the electron.
+```
+#include <iostream>
+#include <math.h>
+
+int main () {
+  float e = 1.6*pow(10,-19); //electronic charge
+  float V = 100; //voltage
+  float m = 9*pow(10,-31); //mass of electron
+  float v = 6*pow(10,6); //speed of electron
+  float E = e*V; //energy transferred to electron
+  
+  std::cout << "The energy transferred to the electron is " << E << " joules." << std::endl;
+  std::cout << "The speed of the electron is " << v << " m/s." << std::endl;
+  
+  return 0;
+}
+```
+## kinetic energy
+corrected code that calculates the kinetic energy of the electron using its mass and velocity: The kinetic energy of the electron is calculated using the equation KE = (1/2)mv^2, where KE is the kinetic energy, m is the mass of the electron, and v is the velocity of the electron. Then the kinetic energy is printed out.
+```
+#include <iostream>
+#include <math.h>
+
+int main () {
+  float e = 1.6*pow(10,-19); //electronic charge
+  float V = 100; //voltage
+  float m = 9*pow(10,-31); //mass of electron
+  float v = 6*pow(10,6); //speed of electron
+  float E = e*V; //energy transferred to electron
+  float KE = (1/2)*m*pow(v,2); //kinetic energy of electron
+  
+  std::cout << "The energy transferred to the electron is " << E << " joules." << std::endl;
+  std::cout << "The speed of the electron is " << v << " m/s." << std::endl;
+  std::cout << "The kinetic energy of the electron is " << KE << " joules." << std::endl;
+  
+  return 0;
+}
+```
+## relativistic effects
+to include relativistic effects, we need to use the formula for the total energy of a particle with mass, which is given by E = mc^2 + (1/2)mv^2. This formula accounts for the increase in mass due to the particle's velocity, which is a relativistic effect. Here's the code that includes this modification: code uses the formula KE = mc^2(sqrt(1-(v^2/c^2))-1) to calculate the kinetic energy of the electron, taking into account the relativistic effects on the mass of the electron.
+It also includes the constant speed of light, c, to make the calculation accurate.
+Keep in mind that this formula is only valid for small velocities compared to the speed of light.
+```
+#include <iostream>
+#include <math.h>
+
+int main () {
+  const float c = 2.998*pow(10,8); //speed of light
+  float e = 1.6*pow(10,-19); //electronic charge
+  float V = 100; //voltage
+  float m = 9*pow(10,-31); //mass of electron
+  float v = 6*pow(10,6); //speed of electron
+  float E = e*V; //energy transferred to electron
+  float KE = m*pow(c,2)*(sqrt(1-pow(v,2)/pow(c,2))-1); //kinetic energy of electron
+  
+  std::cout << "The energy transferred to the electron is " << E << " joules." << std::endl;
+  std::cout << "The speed of the electron is " << v << " m/s." << std::endl;
+  std::cout << "The kinetic energy of the electron is " << KE << " joules." << std::endl;
+  
+  return 0;
+}
+```
+
 
