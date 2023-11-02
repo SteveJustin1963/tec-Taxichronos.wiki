@@ -221,6 +221,10 @@ probably seen a picture like this or a demo like this lies all lies and one of
 the coolest ideas is the idea that gravity might inhabit extra Dimensions this is the standard bent sheet analogy
 0:20
 for curved space-time but I think this demo is misleading
+
+
+
+
 ### Introduction
 0:27
 in 1905 Einstein gave us the equation for mass
@@ -262,6 +266,26 @@ mechanics and quantum mechanics is struggling to help us understand where gravit
 is quantum mechanics should at some level explain everything and even though
 2:28
 these theories don't seem to get along the truth is they influence each other
+
+The statement you provided touches on several complex mathematical concepts that arise from both the theory of relativity and quantum mechanics. Here's a list of the key mathematical ideas and areas involved:
+
+1. **E=mc² (Mass-Energy Equivalence)**: This is the famous equation from Einstein's special theory of relativity that shows how energy (E) and mass (m) are related, where c is the speed of light in a vacuum. This requires algebra and an understanding of the conservation of energy.
+
+2. **Special Relativity**: This theory includes mathematical formulations for time dilation, length contraction, and the relativity of simultaneity, which involve Lorentz transformations. The mathematics here includes algebra, differential geometry, and matrix calculus.
+
+3. **General Relativity**: This is a theory of gravitation that describes gravity not as a force, but as a consequence of the curvature of spacetime caused by mass and energy. The core mathematics involves tensor calculus, differential geometry, and partial differential equations.
+
+4. **Spacetime**: This concept is fundamental to both special and general relativity and involves a four-dimensional continuum where space and time are interwoven. The mathematics of spacetime includes geometry and topology.
+
+5. **Quantum Mechanics**: This includes wave-particle duality, the Heisenberg uncertainty principle, and the Schrödinger equation. The math here is complex and includes linear algebra, complex numbers, differential equations, and probability theory.
+
+6. **Quantum Field Theory (QFT)**: While not explicitly mentioned, QFT is the mathematical framework for quantum mechanics, describing the behavior of fields associated with elementary particles. It involves group theory, representation theory, and functional analysis.
+
+7. **Electromagnetic Waves**: The mathematical description of electromagnetic waves involves Maxwell's equations, which are a set of partial differential equations.
+
+Each of these areas requires a sophisticated level of mathematical understanding, and together they form the backbone of theoretical physics that describes the fundamental nature of our universe. Integrating these theories into a single framework, often referred to as the quest for a "Theory of Everything," is one of the greatest challenges in modern physics, requiring potentially new and undiscovered mathematics.
+
+
 ### Current Theories of Extra Dimensions
 2:33
 our first hope at making sense of these two theories came from a colleague of Albert Einstein
@@ -315,6 +339,34 @@ ever since this started you learn it in school you see it on YouTube it's everyw
 5:13
 similar to a bowling ball on a trampoline or a little bit like this
 5:19
+
+
+
+
+
+Theodore Kaluza's proposal, which emerged in 1921, was a groundbreaking concept in the realm of theoretical physics. Kaluza was a colleague of Albert Einstein, and his proposal sought to extend and modify the existing framework of Einstein's general theory of relativity. Here's an expansion on Theodore Kaluza's proposal:
+
+**Background:**
+At the time, Albert Einstein had already revolutionized physics with his theory of general relativity, which described gravity as the curvature of spacetime. According to Einstein's theory, our observable universe was composed of four dimensions: three spatial dimensions (length, width, and height) and one time dimension. This four-dimensional spacetime formed the basis of Einstein's theory.
+
+**Kaluza's Bold Idea:**
+Theodore Kaluza's proposal was both elegant and daring. He suggested that the implications of Einstein's general theory of relativity went beyond the known four dimensions. In essence, Kaluza introduced the idea of a fifth dimension, adding to the traditional three spatial dimensions and one time dimension.  https://en.wikipedia.org/wiki/Kaluza%E2%80%93Klein_theory
+
+**Five-Dimensional Spacetime:**
+In Kaluza's vision, the universe was not confined to just the familiar four dimensions. Instead, he posited the existence of an additional, hidden dimension. This fifth dimension was a spatial dimension, similar in nature to the three we experience in everyday life. However, it was different in that it wasn't readily apparent and was postulated to be compactified or small, possibly at the quantum scale.
+
+**Mathematical Framework:**
+To support his proposal, Kaluza used the mathematics of Einstein's general relativity and extended it to incorporate this new fifth dimension. The equations he developed, now known as the Kaluza-Klein equations, described how the gravitational field could operate in this five-dimensional spacetime.
+
+**Challenges and Implications:**
+Kaluza's idea was revolutionary, but it also faced challenges. One of the primary questions was, "Where is this fifth dimension?" Kaluza's proposal didn't provide a clear physical explanation for the location or nature of the extra dimension, and this raised skepticism among physicists.
+
+**Legacy:**
+Despite these challenges, Kaluza's proposal laid the groundwork for further developments in theoretical physics. His ideas inspired subsequent researchers, including Oskar Klein, who suggested that the fifth dimension could be compactified and small, addressing the question of its apparent absence in our everyday experiences. The Kaluza-Klein theory, which combines general relativity with extra dimensions, became a significant precursor to more modern theories, such as string theory.
+
+In summary, Theodore Kaluza's proposal introduced the concept of extra dimensions in the context of Einstein's general theory of relativity. While it faced initial skepticism and questions about the nature of the fifth dimension, it played a crucial role in advancing theoretical physics and contributed to the development of subsequent theories exploring hidden dimensions and the fundamental nature of the universe.
+
+
 
 ### Setting Expectations
 5:36
