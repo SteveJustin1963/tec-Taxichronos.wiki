@@ -205,3 +205,1202 @@ int main () {
 ```
 
 
+
+
+
+## Chris The Brain - Chapter 1-4: Rethinking General Relativity as 5 Dimensions of Physics - A Unifying Theory of Gravity
+transcript  
+
+
+### Teaser
+0:00
+however Newton's law of universal gravitation isn't actually a universal law if you've heard of it you've
+0:07
+probably seen a picture like this or a demo like this lies all lies and one of
+0:13
+the coolest ideas is the idea that gravity might inhabit extra Dimensions this is the standard bent sheet analogy
+0:20
+for curved space-time but I think this demo is misleading
+### Introduction
+0:27
+in 1905 Einstein gave us the equation for mass
+0:33
+energy equivalence in 1915 he gave us his theory of special and
+0:40
+general relativity a hundred years later and we're still struggling with the
+0:47
+things these theories have taught us about our world the universe and reality these theories taught us that everything
+0:55
+is made of energy that time is relative that nothing can exceed the speed of
+1:00
+light and that gravity which we think of often as a force is actually an effect
+1:07
+from the curve of space and relativity coming together into what we now call
+1:13
+space time all of these ideas Einstein showed the world we're on top of the
+1:19
+fact that the previous few decades around the late 1800s we were already beginning to discover the world of
+1:25
+quantum mechanics this is the world of atoms electron subatomic particles
+1:31
+electromagnetic waves and this gave to us a new way to look at our world because we started to realize
+1:37
+that everything around us is mostly empty space with teeny tiny little particles pushing and pulling against
+1:44
+each other which is a mind-blowing idea but the Pinnacle of our consternation
+1:51
+is the fact that the math that we have for general relativity and quantum
+1:56
+mechanics both seem to do a great job at describing the world around us but they
+2:04
+don't get along while general relativity helps us understand gravity and it helps
+2:10
+us understand relative time we don't see gravity in quantum
+2:16
+mechanics and quantum mechanics is struggling to help us understand where gravity comes from because our thinking
+2:22
+is quantum mechanics should at some level explain everything and even though
+2:28
+these theories don't seem to get along the truth is they influence each other
+### Current Theories of Extra Dimensions
+2:33
+our first hope at making sense of these two theories came from a colleague of Albert Einstein
+2:41
+his name was Theodore Kaluza he proposed in 1921 that the implication of general
+2:48
+relativity as Einstein laid it out is that our world is in four dimensions and when I say four I mean three plus one
+2:56
+you know length width height and we have time and the reason we say plus one is because time is weird and we don't seem
+3:02
+to understand it as a demand to Loser proposed that we have in fact five dimensions
+3:08
+um maybe best Representatives four plus one that idea was so promising Einstein
+3:14
+told him at first glance I like your idea enormously while the math seemed
+3:20
+promising the biggest objection at the time to cluse's idea of five Dimensions is that okay if there is five Dimensions
+3:30
+where is it great question in 1926 Oscar
+3:35
+Klein offered an answer maybe The Fifth Dimension is there but it's very very
+3:40
+small it's a Quantum Dimension this became what we know today as the cluesa
+3:46
+Klein Theory the idea of quantum Dimensions Dimensions that are really really small hung around in theoretical
+3:52
+physics with a kind of cult following the more popular version of this idea today is string theory which postulates
+4:00
+not five Dimensions but 10 11 or even as high as 27 Dimensions again there is a
+4:07
+lot lot of promising math Behind these ideas but the question remains
+4:13
+because we can't test it if we can't see it if we can't observe it how do we know
+4:18
+they're there other than just hey the math kind of fits so this is what I'm going to talk about today
+### My Proposal
+4:24
+I would like to propose a different way of thinking about dimensions and space
+4:30
+itself so that we can finally observe identify test and understand extra dimensions for
+4:39
+this video though I'm going to be focusing on that Fifth Dimension and
+4:44
+after giving this a lot of thought I believe the reason we have gone for over a hundred years since Einstein without
+4:51
+being able to understand where this extra Dimension is or be able to make any progress on this
+4:58
+comes down to one image one single idea that has been pounded into our brains
+5:05
+ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
+5:13
+similar to a bowling ball on a trampoline or a little bit like this
+5:19
+
+### Setting Expectations
+5:36
+all right before we dive in let me talk a little bit about what to expect from this video
+5:42
+I am focusing the first half of this video on Concepts I think everyone can
+5:47
+follow along with and then the second half of the video is going to dive more into the math and the evidence I have
+5:53
+put chapter markers and descriptions so that wherever you find yourself uh at
+6:00
+your level of science you can kind of skip around and and watch this video as you feel like you prefer to for those of
+6:08
+you who are here for the click bait thumbnail yes I really am going to talk about how you can perceive five
+6:14
+Dimensions however it is also my intention to make this video a pitch for a real scientific theory which I hope
+6:22
+can fill in the gaps between quantum mechanics and general relativity I call it the unifying theory of dimensional
+6:29
+geometry and interaction or the universe is a really weird shape all that said I
+6:35
+do have to start somewhere uh I am assuming that you're watching this video with a basic knowledge of general
+6:41
+relativity and quantum mechanics enough that you kind of already know the conflicts between the two
+6:47
+if that's not you but you're still interested in this video I have included Below in the description links to
+6:53
+different content creators on YouTube who explain the ideas of general relativity and quantum mechanics I
+6:59
+believe in a very accessible way there are some great content creators on YouTube when it comes to science and the
+### "Thank You" to YouTube Science Content Creators
+7:06
+people I've linked to below not only do a great job they're often very fun but most of all they're very accurate in
+7:12
+what they present and I just want to take a minute to give a shout out to a few of my favorites uh Sabine
+7:19
+hasenfelder I hope I'm saying that right probably the most sane voice in physics
+7:25
+right now parth G does excellent math tutorials when it comes to relativity
+7:30
+and quantum mechanics and many things also is the person who has personally made me realize that the plural of math
+7:38
+is maths and no one can convince me otherwise at this point maths it's just fun to say
+7:44
+uh three blue one brown great place to go for any math tutorials uh minute
+7:50
+physics also does a great job with stick figures and fun illustrations uh the
+7:55
+science Asylum is probably the uh I'm pretty sure he's going for the next Bill Nye the Science Guy and he does a pretty
+8:01
+good job at it and Dr Don Lincoln from fermilab also a great job in helping you
+8:07
+understand where we really are what we understand what we don't these are all great content creators and while I
+8:13
+recommend these channels I do want to make it clear I haven't spoken to any of these people before doing this video I
+8:19
+have no idea if any of them would even want to be associated with this or me personally so don't assume just because
+8:26
+I'm recommending them that that there's any endorsement or anything here so that being said uh now that you're all caught
+8:32
+up we're gonna dive into it and I hope you enjoy foreign [Music]
+
+### Chapter 1: Dimensional Concepts
+8:43
+Edwin Abbott wrote the book Flatland in this book creatures live in a
+8:49
+two-dimensional World identified by shaped circles squares and during the book they interact with
+8:55
+creatures from one dimension and creatures from three dimensions and while he originally wrote this book
+9:01
+to be a social commentary the book also opened up our imagination into thinking
+9:07
+about what it would be like to experience objects or or phenomenon from extra dimensions in our reality
+9:14
+in 1980 Carl Sagan did a bit on four dimensions in his show Cosmos on PBS
+9:21
+that segment inspired me a lot which is part of the reason why I started going down this Rabbit Hole by breaking down
+9:27
+these ideas and having them in our minds as we move forward it'll make it easier to understand how we can perceive these
+9:34
+extra dimensions so let's start with the simplest idea and that idea is that each dimension
+### Dimensional Concept 1: Dimensional Stacking
+9:42
+stacks on the other so you have one dimension you have a
+9:48
+line two Dimensions we take that line we stack it up we get a square
+9:55
+how do we stack a cube this is how most people tend to draw a tesseract or the
+10:01
+idea of a fourth dimensional Cube it's basically kind of like a cube inside of a cube just with a lot more lines I have
+10:07
+a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size
+### Dimensional Concept 2: Distance Difference
+10:15
+change with dimensional perspective for example two objects can be right next to each
+10:22
+other in two dimensions and yet in three dimensions they're actually extremely
+10:28
+far apart people like playing with this on Instagram all the time by taking pictures of them pinching the Eiffel
+10:35
+Tower in their fingers concept number three higher Dimension objects can only be
+### Dimensional Concept 3: Dimensional Observation
+10:42
+observed in lower Dimensions through relative motion this one starts getting
+10:48
+tricky let me explain if I live in a two-dimensional World a flat land
+10:53
+and a three-dimensional object let's say a ball comes through my world that ball
+10:59
+is going to appear out of nowhere as a DOT it's going to grow into a circle and
+11:06
+then that circle is going to shrink and it's going to disappear now the only way I have any ability to
+11:13
+tell how big that object was or or understand the shape of it
+11:19
+is by how it changes over time concept number four
+### Dimensional Concept 4: Dimensional Geometry
+11:24
+we could perceive multiple objects in a lower Dimension that are actually a
+11:31
+single object in a higher dimension and the only way we know
+11:37
+that those multiple objects in a lower Dimension are actually one object
+11:42
+is if interacting with one of the objects affects the other this concept
+11:47
+alone can explain some of the Strange Behaviors that we see in quantum mechanics I won't go into it now we'll
+11:55
+get to that later entanglement concept number five
+### Dimensional Concept 5: Space vs Objects
+12:01
+Dimensions can be experienced as objects or in space and and what here's what I
+12:07
+mean by that when we try to think of multi-dimensional objects we often try to think of you know cubes and
+12:12
+tesseracts objects but a dimension can also be space
+12:18
+it can be something that you're inside of so when we're thinking about Dimensions
+12:23
+let's keep in mind that we can experience something from an extra Dimension as an object
+12:30
+but also as space we are inside of and that's going to be important as we move
+### Dimensional Concept 6: Limited Dimensions
+12:36
+forward concept number six a dimension can be limited but still be
+12:42
+everywhere at once now this is one of the hardest things for people to get so I'm going to try
+12:47
+really hard here to make it easy we live in a three-dimensional world and at least as far as we're normally aware
+12:52
+those three dimensions are infinite the universe seems to infinitely go this way in this way in this way as far as we can
+13:00
+tell it just keeps going well think about if you lived in a two-dimensional world you would still
+13:05
+think the universe was infinite because the two Dimensions that you interact with every day go on forever but what if
+13:13
+you took a two-dimensional world and added just a little bit of a third dimension I call this the ant farm
+13:19
+Dimension to the most part the ants kind of just have two Dimensions but that third dimension is really small like
+13:25
+maybe an inch to the ants point of view they wouldn't think of that third dimension as a dimension they would do
+13:32
+kind of what we do with time they wouldn't think of their world as three-dimensional they would think of it as two plus one because the rules for
+13:40
+that third dimension are different than it is for the other two it's short all right concept number seven and here's
+### Dimensional Concept 7: Distribution of Energy
+13:47
+where we're getting really deep the total energy of a closed system if
+13:53
+distributed equally across all dimensions each Dimension will contain
+13:59
+exponentially less energy you could also see this in stunts you know stunt man
+14:05
+falling off a building that's a straight down one-dimensional Force body floor by
+14:10
+adding a matte outside of it that Force becomes distributed across a large
+14:16
+three-dimensional surface so this idea of how Force
+14:22
+gets concentrated as you go lower and lower in Dimensions but spread out the more Dimensions you express that force
+14:28
+in is very important to remember and I'm just going to jump to one thing
+14:33
+right off the bat that's how a nuclear bomb works I mean the whole reason E equals m c square is
+14:42
+a reality and that we can take something as teeny tiny as a hydrogen atom
+14:48
+and break it apart and get devastating city-wide destructive force is because
+14:55
+Force that is being expressed over many many
+15:00
+dimensions all of a sudden becomes expressed only in R3 and when that happens it's a lot worse
+15:09
+and those are seven dimensional Concepts
+### Chapter 2: Gravity Misconceptions
+15:17
+all right so we're getting to the good stuff but we still need to take a minute and talk about some misconceptions on
+15:22
+gravity remember when we talked about the bowling ball on a trampoline earlier
+15:29
+no no no we already went through that people love this analogy for Gravity because it feels good it's most people's
+15:36
+first introduction to the idea of Curves based time both show a round thing going
+15:42
+around around things it's familiar while all physicists agree it is a rough
+15:49
+illustration of what's going on with gravity the deeper problem is that it is completely backwards base time doesn't
+15:57
+form a vortex at all that is a fundamental misinterpretation of general relativity instead of a bowling ball on
+16:05
+a trampoline a more accurate analogy would be a bowling ball in jello wait no
+16:11
+sorry more like a bowling ball in a box of jello so no matter what level of
+16:17
+familiarity you have with general relativity your reaction at this point probably ranges from a Stern eyebrow
+16:24
+raise to possibly yelling at the screen well good you should be skeptical but
+16:30
+don't worry I brought receipts if you ask most people to describe gravity gravity they probably say something like
+16:36
+this gravity is the force that pulls us down our more sciencey people might say
+16:43
+gravity is a force that causes objects with mass to attract one another both
+16:48
+these statements are almost completely wrong amazing every word of what you just said
+16:55
+was wrong gravity is not a force it's an effect this is not my opinion this is
+17:03
+the point this is the meaning of general relativity so let me pause to see that there's a lot about gravity
+17:10
+and general relativity that gets misunderstood lost or forgotten in these
+17:16
+discussions we are going to take a minute to review what general relativity taught us regarding our misconceptions
+17:23
+of gravity I want to make it clear at this point that this is not my a part of my theory
+17:29
+this is not my opinion there will be a label at the bottom of the screen so that you
+17:35
+know at what point I'm switching from just talking about things that the science Community already knows to when
+17:42
+I'm getting into the stuff I'm proposing so as crazy as these next few things may
+17:48
+seem just know all right so misconception number one like I said gravity is not a force
+### Misconception 1: "Gravity is a force"
+17:55
+gravity is actually a phenomenon produced by two main effects uh the
+18:01
+first one is time dilation most of what we call gravity is actually the effect
+18:07
+of time moving slower in a gravitational field think of a row boat where a person
+18:13
+on one side is a lot weaker than the person on the other this unequal motion
+18:19
+on both sides of the boat represents a lot of what happens when things enter
+18:25
+into an orbit or gravitational field they start turning as one part starts
+18:30
+going slower than the other That's What Causes That kind of pull effect the next thing that causes what we feel is
+18:37
+gravity is the curve of space-time so the the time dilation I'm referring
+18:43
+to that's not an on off switch the way that works is it's more like a gradient meaning that The Closer you are
+18:50
+to the center of gravity the more time slows down so because of that gradient that creates something that
+18:57
+in general relativity we call geodesics and it requires a lot of math it's a lot
+19:04
+of what this equation here for general relativity is about so those two
+19:09
+phenomenon together time dilation and the curve of space time that's what
+19:15
+actually causes gravity now again if you're struggling with this idea I will have uh references Below in the
+19:21
+description so you can see people that just spend a whole lot of time just on this one thing we fall towards the Earth
+### Misconception 2: "We 'fall' towards the Earth"
+19:28
+well that's that's wrong I mean it's what we experience it's what we see but again according to general
+19:35
+relativity and what we've learned about physics it's actually not accurate basically uh what you feel is gravity
+19:42
+when you are standing on the ground is not because you are being pulled down to the Earth it's because the Earth is
+19:49
+accelerating up towards you one of the best ways to experience and understand this is uh to take a scale
+19:58
+like to take you know to measure your weight into an elevator you will notice that as the elevator accelerates up your
+20:07
+weight will increase likewise if an elevator is going down and you're in the
+20:13
+elevator you will get lighter for a bit as the elevator accelerates downward while your mass stays consistent weight
+20:19
+is a consequence of accelerating Force it's basically a measurement of how much
+20:25
+one thing is pushing on another now I don't want to spend too much time on this concept but I know it can be a
+20:31
+difficult one so if this is new to you veritasium has done a great video on
+20:36
+this um really thorough explanation and I have also linked to it in the description the reason I want to
+20:43
+highlight this concept is because it raises a mind tingling question
+20:48
+how is it the Earth is always accelerating outward without getting
+20:53
+bigger it's it's just hard to picture so the technical answer or the current
+20:58
+answer is with gravity it's causing space to kind of turn in towards the Earth
+21:06
+but we're not actually moving it's space that's changed so in order for us to
+21:13
+stay still the Earth has to be pushing against us to keep us in place that's
+21:19
+how you can start to answer that question how is the earth accelerating without getting bigger so that explanation is mathematically sound but
+21:25
+just because the math Works doesn't mean we know why it works conceptually there
+21:31
+is a problem here that has always troubled me first there is a big chicken and egg problem
+21:37
+Newton's third law states for every action there is an equal and opposite reaction
+21:43
+so we know that one of these effects the curve of space time or the acceleration
+21:49
+of the Earth has they one of them has to cause the other
+21:54
+so which one is it is it the Earth accelerating or is it the curve of space
+22:00
+time that's causing the other effect that's an interesting one we're going to get into a little bit later
+22:07
+second this is still the only case in nature we have something accelerating but not
+22:14
+moving visibly in three-dimensional space yeah yeah I know I said space time is curved
+22:20
+curved where misconception number three the speed of light is constant all right
+### Misconception 3: "The speed of light is always constant"
+22:27
+hold on before you throw tomatoes at the screen hear me out
+22:33
+one of the foundations for both general relativity and quantum mechanics is that
+22:38
+the speed of light is constant this is also one of the most miscommunicated principles in physics so first of all
+22:45
+it's not the speed of light that's constant uh the constant is actually the speed of
+22:52
+causality which is a better representation of the c and e equals m c squared it limits
+22:59
+speed but it also limits things like vibration voltage or how hot something
+23:04
+can get that c is a it's a limit to many things almost any time there's energy C
+23:09
+is there as a limit light itself just normal light can actually be slowed
+23:15
+down in a variety of ways we know that we can slow it down by shining it through different substances
+23:20
+it's more accurate to say that c is the
+23:25
+speed limit for light as a matter of fact without it light for all we know could have an infinite speed limit
+23:31
+second even C is not constant in all frames of
+23:37
+reference in general relativity [Music] okay it's true there is one time one
+23:45
+situation one circumstance where we observe C changing and that is
+23:53
+when light or for that matter anything travels through a gravitational field
+23:59
+many of you have probably seen the videos which explained how light is
+24:04
+always observed traveling the same speed regardless of your frame of reference if not I also link to that in the
+24:10
+description this however is true for special relativity not general relativity and it's not that these two
+24:18
+things conflict with each other it's just that general relativity is covering more circumstances than special
+24:24
+relativity especially in regards to gravity so here's how it works
+24:30
+let's say I have two spaceships out in space they're not near any gravitational field just enjoying the dark deadly cold
+24:39
+soulless void of space now if one spaceship sorry now if one spaceship shines the
+24:47
+light at the other spaceship that light is going to travel in a straight line and it's going to go the full speed of C
+24:54
+however if we take these two spaceships leave them the same distance apart
+24:59
+but now we're going to put Earth's gravitational field between them when the first spaceship shines that light to
+25:06
+the frame of reference of the second spaceship that light is going to slow
+25:12
+down redshift and bend a little bit as it comes and what that does is it means
+25:19
+that the second spaceship is going to see the light from the first spaceship a
+25:24
+little farther out than what it actually is and we call that gravitational lensing
+25:31
+all right so all three of these misconceptions all three of these ideas are critically important to getting to
+25:37
+our next chapter which we're going to now finally talk about The Fifth Dimension
+### Chapter 3: The Fifth Dimension
+25:45
+[Music] okay now we're gonna take
+25:51
+everything that we've covered from the dimensional Concepts along with those weird realities of
+25:58
+gravity that we covered with the misconceptions and we're going to put them together to reveal a fifth
+26:05
+dimension of physics you'll notice I said A Fifth Dimension not The Fifth
+26:11
+Dimension and here's why right now we refer to our four-dimensional universe
+26:17
+as three plus one the dimension I am going to argue for
+26:26
+is here I am actually adding a fourth spatial Dimension which brings time to
+26:32
+number five so since the current three dimensions are X Y and Z we're going to
+26:39
+call this four spatial Dimension W to illustrate how gravity can be understood
+26:45
+by a four spatial Dimension we are going to revisit our two-dimensional world
+26:50
+again let's say we have two circles moving through two-dimensional space at the
+### A 2D Example of Extra Dimensional Space
+26:57
+same velocity their movement right now is on inertia from a third person view
+27:02
+overhead we will notice that one of the circles seems to slow down for a bit
+27:09
+and then return to normal speed now the two circles are no longer side
+27:15
+by side what happened well from our overhead view there is no
+27:20
+answer but if we take this and turn it on its side as we can see from our
+27:27
+three-dimensional perspective the circle's 2D world is bending into a
+27:33
+third dimension the reason for the change in motion is simply due to the
+27:38
+extra distance required by adding a dimension of motion to the circles this
+27:44
+Bend would be imperceptible the only way for the circle to be aware of that third
+27:51
+dimension is by relative motion from another Observer sound familiar but now
+27:58
+I have to point out the Fatal flaw in this analogy because it's the same flaw
+28:04
+with the popular bowling ball on a trampoline when I showed you this image you most likely thought of a hill like
+28:11
+what you experienced in real life in our experience a hill has resistance on the
+28:17
+way up and gives you kind of a boost on the way down it is natural for us to think this way
+28:23
+because it's the world we experience it's what we're familiar with however the reason for the change in
+28:30
+motion in this analogy is simply due to the extra distance required by adding a
+28:38
+dimension of motion now don't get confused with this analogy the hill could be represented as a bump it could
+28:43
+be a valley it could be in any direction because the direction is irrelevant there is no direction it's just extra
+28:49
+space the problem with the trampoline analogy is that we get stuck on associating it with the concept of
+28:56
+gravity it's familiar but It ultimately teaches us nothing because we end up
+29:02
+explaining gravity with gravity these are examples of circular reasoning as we
+29:08
+move up to our 4D reality what we call gravity is an extremely
+### Gravity as a 4th Dimension of Space
+29:15
+similar phenomenon an object traveling in a vacuum of space will appear to slow
+29:21
+down upon entering a gravitational field to the perspective of an outside Observer not because it's falling down
+29:30
+into a Vortex not because it's being pulled in by a plane but simply because it's traversing
+29:37
+additional distance in an extra Dimension gravity therefore is best and
+29:43
+most simply explained as a fourth dimension of space objects in a gravitational field slow down to the
+29:51
+perspective of an external Observer because they're actually traveling through more space
+29:57
+I believe this concept has eluded us for so long simply because it is outside of
+30:03
+our experience we live our entire lives in only one frame of reference here on
+30:08
+Earth it's like how a fish in the ocean isn't aware of the ocean until there
+30:15
+they leave it my goal at the end of this chapter is not just to make a case for the fourth
+### A Bowling Ball in a Box of Jello
+30:20
+dimension but to teach you a new way to perceive it for yourself and a new way of looking at the world both of these
+30:27
+goals start with my new analogy for Gravity a bowling ball in a box of jello
+30:34
+when we put the bowling ball into the jello it displaces the jello so remember
+30:41
+all the weird things we covered about gravity in the last chapter gravity is an effect not a force we don't fall down
+30:47
+the Earth pushes up the speed of light or sea can seem to change depending on
+30:52
+your point of reference well all these things make a whole lot more sense when
+30:57
+space is like argelo when an object displaces something uh it could be Jello
+31:02
+water or even air it creates pressure the bowling ball is exerting pressure
+31:09
+outward on the cello and the jello is exerting pressure inward on the Bowling
+31:15
+Ball the jello will also be compressed or denser around the bowling ball than
+31:21
+it is farther away says we can see this analogy lines up
+31:27
+much more with what we're actually seeing with gravity instead of thinking of space time as curved into a Vortex
+31:35
+which again is defining Gravity by gravity fourth dimensional space is
+31:41
+compressed while Fifth Dimension or time still remains constant
+31:48
+it's just that that constant includes not only the three dimensions we're
+31:54
+familiar with of motion but also a fourth it looks like this if we were to create a giant ruler
+### Using 3D Space to Measure the 4th
+32:01
+that stretched all the way from the surface of the Earth to the surface of the Moon and let's say we can turn gravity on and
+32:09
+off okay that ruler will not move when we turn gravity on the ruler is still there
+32:17
+touching the surface of the Earth and touching the surface of the Moon we turn gravity off the ruler is still there the
+32:24
+only difference is with gravity on now it's going to take more energy and more
+32:31
+time to travel again from an outside Observer from the surface of the Earth to the
+32:37
+Moon than it would if the gravity was turned off keep in mind a very important principle here nothing can be measured
+32:45
+without something to compare it to we know something is 12 inches only because
+32:50
+we know how long an inch is we know something takes a minute because
+32:55
+we know how long a second is therefore we only know gravity changes
+33:01
+what we currently call space time because 3D space does not change
+33:08
+so three dimensions of space aren't changing a fourth dimension of space is
+### Killing "Space-Time"
+33:14
+what what I really love about this way of thinking about general relativity is
+33:19
+that we can stop calling it space time um I think that's one of the most confusing parts of this whole thing is
+33:28
+by calling it space time we're just admitting you know time is changing something weird is happening with space
+33:33
+we don't know what with a fourth dimension of space that we acknowledge it can just be space and
+33:41
+time foreign [Music]
+33:47
+it just really simplifies things because it clarifies the nature of time
+33:52
+instead of being wibbly wobbly to being a much more reliable uh constant and it
+33:59
+changes space from having to do weird things like vortexes and stuff that that
+34:06
+you know we continually struggle with to just having a little more room to it so
+### How to Perceive Five Dimensions
+34:13
+how do we how do we become aware to perceive a fourth dimension of space
+34:18
+well the truth is you experience it every day it's just that we happen to call the experience wait
+34:25
+foreign
+34:30
+so I got two balls here sorry two more balls and uh this one's 12 pounds and I got
+34:36
+this one is six pounds now obviously 12 pound weighs more than six pounds but what I'm feeling is I'm feeling the
+34:43
+resistance okay the acceleration or accelerating up pushing against this this pushing back on my hand this
+34:49
+likewise however just like with our elevator analogy if I accelerate this one really fast I
+34:59
+can feel the same amount of resistance on my hand as this one
+35:05
+and that's because the displacement of fourth dimensional space is equivalent to moving in
+35:13
+three-dimensional space either way it's just distance and we experience that
+35:18
+distance or that acceleration either through forcing it through three-dimensional space
+35:24
+or the fact that it's just displacing fourth dimensional space
+### The "Shape" of the 4th Spatial Dimension
+35:32
+let's take another look at the theoretical tesseract which again the best we've been able to
+35:38
+do is to draw a fourth dimensional object by taking a three-dimensional Cube and adding a bunch of lines to it
+35:46
+the the drawing itself illustrates the absurdity of trying to draw extra
+35:52
+Dimensions with the ones we are already familiar with for perspective this would be like a
+36:00
+two-dimensional being drawing a cube like this there is a hint of truth of course in
+36:06
+both of these but the reality is still far away we're never going to understand
+36:12
+extra Dimensions by taking our three-dimensional graphs and just sticking more arrows onto it I'm gonna
+36:20
+go here maybe here there here oh maybe it's here the fourth dimension is not on the graph the fourth dimension is
+36:27
+through the graph just like a 3D extension on a 2d plane
+36:34
+the fourth dimension extends space in a way we can only perceive by relative
+36:39
+time and motion in truth we already know what a tesseract looks like it actually looks
+36:46
+like this this one we have length width height so
+36:53
+three dimensions but it also has weight I mean not much it's wood but it has
+36:58
+weight if it were just a three-dimensional Cube it would have no weight because it's
+37:04
+just three dimensions the only place a three-dimensional Cube exists is in math or in a computer simulation that's why
+37:10
+video games are so weird and full of clipping errors but let's take this for a minute and now
+37:17
+think about it and let's put the theoretical Tesseract right here so Cube
+37:23
+within a cube right the one thing our theoretical Tesseract has right
+37:29
+is that a fourth dimensional Cube can be a different size in three
+37:34
+dimensions than four dimensions that part's correct so is it with this
+37:42
+this Cube takes up a certain size and three-dimensional space
+37:47
+but the amount of fourth dimensional space is slightly bigger than the three-dimensional space that's how it
+37:54
+has gravity that's how it has mass the Earth
+37:59
+the gravity we are experiencing is the fact that it's larger in four dimensions
+38:04
+than it is in three now that I've shown you how we perceive
+38:09
+a fourth dimension and what part it plays in our reality let me take a minute and talk about why this is so
+38:15
+important so up until now I've been reasoning mainly through analogy and
+38:20
+Concepts and I have been doing this because I want this idea to be as accessible as
+38:25
+possible but I also realize that for this to be a scientifically valid concept at some point it has to show
+38:32
+itself in the maths so
+38:37
+let's rewrite general relativity
+### Chapter 4: Rethinking General Relativity
+38:46
+all right so going all the way back to the beginning this
+38:53
+is not general relativity it is the equation for mass energy conversion
+38:58
+it is also very easy to understand and it teaches us something amazing about
+39:04
+our reality all you have to know is that E equals energy Mass equals mass you don't
+39:11
+actually have to know C all that much but there it is plain as day it the the Simplicity of the equation itself makes
+39:18
+very obvious what it's trying to tell us about the nature of our universe however
+39:24
+this equation is also practically useless it's oversimplified we can't actually use this equation for most
+39:30
+things in real life if we wanted to actually use this in real life we used
+39:35
+an equation that looks a little more like this or even this
+39:41
+but those are kind of hard to look at and figure out what they're trying to tell you
+39:46
+so as far as education reasons go we stick to this in contrast
+39:53
+this is Einstein's theory for general relativity
+39:59
+this equation is practically useful but pedagogically useless
+40:05
+it's about as transparent as a brick wall oh yeah most of the kind of
+40:11
+mind-blowing reality of what this equation is trying to teach us about our world is is hidden behind these tensors
+40:18
+in the equation and these tensors within themselves have more equations and so in
+40:24
+the end it's lots and lots of equations really short-handed to the point where
+40:30
+unless you have all the background knowledge of years of education it's
+40:35
+almost impossible to really understand what's going on here don't misunderstand me I'm not saying the equation is wrong
+40:42
+except maybe this part but that that's a whole other story it has proven very useful for making
+40:48
+predictions about astrological and gravitational phenomenon
+40:56
+I'm just saying it makes it very hard to understand what is actually going on in
+41:01
+the universe with this therefore like E equals m c squared my goal here is to rework this into an
+41:10
+equation that is practically useless but really good for actually understanding
+41:15
+what is going on in our universe in marketing we call this setting expectations so to do this we will start
+### Counting Five Dimensions with Spatial Geometry
+41:22
+with the basics the Pythagorean theorem c squared equals a squared plus b
+41:30
+squared C in this case is the hypotenuse of a right angle triangle I wish I were
+41:36
+high on pot news it's also the distance between two points in two-dimensional
+41:43
+space this is in physics what we primarily use this for here we're going to start and we're
+41:50
+going to count two Dimensions okay one two now let's move on to three dimensions
+41:57
+if we want to find the distance between two points in three dimensional space we
+42:03
+take Pythagorean's Theorem and we add another dimension now we're going to change the notation
+42:08
+here because I want to start working into thinking of distance you know in space so for here we have D squared
+42:16
+equals x squared plus y squared plus c squared now we have the distance between
+42:21
+two points in three-dimensional space now we add four dimensions and again
+42:26
+we're sticking to the stuff that's already established right now until we get to the fifth in four dimensions the
+42:32
+fourth dimension we're adding is time and for this we use what's called
+42:38
+minkowski space time the equation for this is DS squared equals c squared
+42:44
+times the change in time squared minus the change in x squared minus the change in y squared minus the change in Z
+42:51
+squared first of all what's needed to understand here is that we are finding now not the
+42:58
+distance between two points in space we're finding the distance between two events in space
+43:04
+event one happens at a point in space and time and two happens at a point in
+43:11
+space and time the function of the equation here of the purpose of the equation
+43:18
+is to decide whether or not these two events can influence each other
+43:24
+now oftentimes this is written differently than what I have the pluses and minuses are switched but I've
+43:29
+written it like this to make a point and the point is that c which is our speed
+43:35
+of causality is the bucket of time and distance that we have the farther away
+43:41
+these events get the more we have to pull out of that bucket if these events
+43:46
+get so far apart that they extend past C then these two events can't influence each other
+43:53
+also in this equation we have time well time you have c squared times change in time squared that time is basically
+44:00
+telling us how many buckets of C do we have so if the events are one second apart depending on the notation we use
+44:07
+we have one bucket if we have two seconds apart then we have meters per second but then we have
+44:13
+two buckets of it to pull from this is just basically forming a a
+44:19
+simple problem of can these events be related by causality this also taught us about the phenomenon
+44:30
+where we know that the more we travel through space the less we travel through time
+44:36
+if this concept is new to you you've guessed it I have a link to an explanation in the description
+44:43
+so that's the reality of how we compute four dimensions so now we've just
+44:49
+counted from two Dimensions to four dimensions again this is all currently understood
+44:54
+of Science and Math here and we're going to take the same approach to add a Fifth Dimension now to do this
+45:02
+we're going to admittedly create a very hypothetical situation see the problem with gravity
+45:08
+is that it's not uniform most of the time so around massive objects you know we
+45:16
+need tensors and geodesics to figure out you know all the different variations of gravity as you get closer and farther
+45:22
+away and the fact that the objects around all that stuff so to simplify all
+45:27
+of that what we're going to do for this Fifth Dimension is we're going to take events 1 and 2 from our four-dimensional
+45:34
+situation and we're going to put a box of gravity between them so between events one and
+45:40
+two it's a box of gravity with a uniform value throughout and that will simplify
+45:46
+things for our equation so now all we have to do is calculate the distance between two events in space with a
+45:55
+gravitational influence now there are several ways to quantify gravity there's
+46:00
+gravitational force acceleration you have gravitational potential and you
+46:06
+have time dilation however as you can see at this point we're trying to figure out the distance
+46:12
+between two events in space so the value for gravity that's going to be most important to us for this
+46:18
+equation is time dilation and if you remember earlier from our dimensional
+46:23
+Concepts higher dimensional interactions can really only be measured by relative
+46:30
+motion or time so time dilation is the only way we really can tangibly
+46:36
+understand the effect of the fourth dimension in this situation the basic equation for calculating time dilation
+46:44
+of an object in a gravitational field is this now you can fill these values with you
+46:54
+know anything uh I recommend just picking something like the surface of the Earth as a very common example
+47:00
+so the way this works is if I am a third person Observer outside
+47:07
+like our spaceship from before and I'm looking at someone going from outside a
+47:13
+gravitational influence to landing on the surface of Earth that is what this equation is showing
+47:19
+it's showing the difference to me as a third person Observer so we have T1 and that's going to be the
+47:26
+new time by the person on the surface of the Earth equals and then we have this mess here
+47:33
+times the original time and the original time is the way he would have experienced time before he
+47:38
+went to the surface of Earth when he was out in space so that's what these values mean
+47:44
+so T1 is now the new time that he is experiencing as witness to me as an
+47:50
+outside Observer it looks like he's going slower but the value we're looking for to
+47:56
+attribute to our box of gravity is going to be the original time minus
+48:03
+the new time because what we're looking for is the time difference
+48:08
+so the difference in time caused by gravity so that's the value we're going to take
+48:13
+and we're going to take that value and that is going to be now our new dimension
+48:19
+W so now that we have the value for w we can take it and put it into our the
+48:25
+equation we've been building on for a five dimensional equation determine the distance between two
+48:31
+events in space that's five Dimensions fit neat and tidy
+48:37
+building all the way up from two-dimensional Pythagorean theorem and now we can see what's really going
+48:43
+on here is that this fourth dimension of space is
+48:50
+extending the the time and the energy taken
+48:55
+to Traverse the same distance oh and look at this if W is greater than
+49:04
+our delta T we have a black hole or in this case a black box
+49:10
+because we've eaten up all the buckets of sea there's no way for one event to influence another and there's also no
+49:16
+way anyone can go through the box while this equation is only feasible in our hypothetical situation here and our
+49:22
+you know box of gravity it is not entirely detached from reality while it's true that most the time we're
+49:28
+measuring gravity and and looking at it we're talking about massive objects and
+49:34
+um you know all the different you know stars and planets in space however this idea of quantifying gravity
+49:41
+exclusively through time dilation uh or just or the amount of time it
+49:47
+displaces is exactly the same way that we test for or detect gravitational
+49:52
+waves so it's not that far detached however if you still think I've wandered too far
+49:59
+off the beaten path here let's just take a minute and now relate the simple equation back to general relativity
+### Relating 5D to General Relativity
+50:08
+but Chris gravity is always observed in varying degrees of effect good point so
+50:15
+this guy turns in to the Richie tensor and the Richie
+50:23
+scaler but Chris what about actual objects with mass and different velocities
+50:30
+well that's what we have the metric tensor for but Chris what about
+50:37
+how mass and energy interchange and affect each other well that's what the energy momentum
+50:44
+tensor is for but Chris what about the expansion of the universe well
+50:50
+that's what this is and we don't talk about that right now
+50:56
+the cosmological constant but Chris what about so again the point
+51:02
+is not to replace this because we still need this for practical use the point is
+51:09
+that it's very complicated and this helps make it a lot easier to
+51:14
+understand what's actually happening in our five-dimensional reality one two
+51:20
+three four five but I understand if all I'm doing is
+### Gabriel's Hole and the Problems with Math
+51:26
+simplifying General activity what am I contributing why does it matter well the answer is how we interpret math is just
+51:34
+as important as the math itself these the way we interpret math has dramatic
+51:39
+consequences not just for our struggle to understand the universe but what other equations
+51:46
+then we Justified to build off the previous one so I want to talk a bit about how this
+51:54
+new interpretation of gravity thinking of it as four dimensions of space one of time it will impact a lot of things but
+52:00
+let me make an ex one very specific example of where the way we interpret equation Co very wrong
+52:07
+so what I want to talk about for a minute is Gabriel's horn otherwise known as the painter's paradox
+52:13
+thought up by Evangelista torchelli in this I hope I got that name right in the
+52:19
+17th century Gabriel's horn is a theoretical object with finite volume
+52:24
+but infinite surface area this means that a painter would be able to paint the inside of the
+52:31
+trumpet but never the outside this Paradox stumped mathematicians until
+52:37
+they realized well hey it's not a real object sometimes math is weird it's not
+52:42
+that the math is wrong uh although to be honest calculus
+52:48
+is always an approximation it can be a very accurate approximation but it's always an approximation math is an
+52:55
+attempt to describe reality it is not reality itself it's a way we can test
+53:00
+our assumptions of reality but it is not always the best way to decide reality in
+53:07
+this case it just so happens that the math for volume cancels out and reduces
+53:12
+to Pi whereas the math for surface area again calculus cancels out and reduces
+53:18
+to Infinity now in real life a trumpet could have uh
+53:24
+approximately the same shape but we would have an end to it it would end uh
+53:30
+and we would know where it ended because we could go and measure it but the math the way we approach it can't tell us
+53:36
+where that end is just by itself this whole concept on Gabriel's horn by
+53:42
+the way and the math behind it um is talked about an excellent video by
+53:47
+up and atom which again linked to in the description okay so for some reason we
+53:53
+had some common sense around how to interpret Gabriel's horn but we never
+53:59
+seem to apply that common sense when it comes to things like black holes
+54:04
+the singularity in a black hole is almost the exact same situation as Gabriel's horn by combining two
+54:12
+perpendicular Dimensions so T and what I'm calling W into a single plane you
+54:18
+get a curved surface or curved space time or now what I'm going to call Gabriel's
+54:24
+hole however by having four dimensions of space and one of time now these can be
+54:30
+separated they can be quantized and they can be crossed in other words we can
+### No More "Curved Space"
+54:36
+have limits and actually have an end to the horn so now if you take the four dimensions
+54:42
+of space that that I've just proposed and you put those together and you say
+54:48
+by their combined distance if it exceeds C creates a perimeter by which nothing
+54:55
+no no amount of energy can be expressed you now have a finite black hole
+55:01
+so what's inside a black hole foreign stuff
+### Rethinking Black Holes
+55:11
+Frozen in Time just like a woolly mammoth in the Arctic no Multiverse
+55:17
+sorry Marvel
+55:26
+uh no going backwards in time sorry Marty holy and no portal to hell
+55:35
+oh and by the way the G in all of these equations you know the G that stands for
+### What the Gravitational Constant Actually Represents
+55:41
+the gravitational constant looks like this there have always been three major major
+55:47
+issues we have with G scientists don't always like talk about a lot so the first of all is we have a lot of
+55:53
+trouble measuring it there's a lot of constants like C that we have been able to measure very accurately but gravity
+56:01
+seems to move around the the value you see here is actually more of just kind of an agreed upon close enough number
+56:08
+two we don't know what it represents no one has proposed what G is it's it's in
+56:14
+all of our equations but we don't know what's causing it or why it is what it is number three gravity is very weak
+56:22
+compared to all the other forces that we see in nature and that is also very
+56:28
+interesting to scientists with the dimensional Theory I am proposing we can
+56:33
+now deduce that g is the total amount of
+56:39
+fourth dimensional space displaced by matter and as a matter of
+56:44
+fact it is that displacement of fourth dimensional space that causes all the
+56:49
+other effects of gravity this helps us understand not only gravity better but it helps us understand
+56:55
+mass or matter better because keep in mind everything's made of energy at some
+57:02
+point we have to cross the line from energy into matter and now we have a
+57:08
+clue as to how that happens it is energy specifically displacing fourth
+57:14
+dimensional space and everything else can be attributed to that displacement this can also explain why it's so hard
+57:22
+to measure objects with mass don't displace
+57:27
+everything around it according to its size because as we talked about in the
+57:33
+beginning of the video uh most everything with matter is mostly
+57:39
+empty space so if I have for example
+57:44
+my little tesseract it is not displacing its size in three
+57:49
+dimensions of fourth dimensional space it is only displacing the amount of space necessary for the
+57:57
+atomic elements to exist that's what's actually getting displaced everything at
+58:04
+a small scale is just mostly empty space so there's not a lot of displacement
+58:09
+going on for these atoms to exist that is why compared to the size of the
+58:15
+object the gravitational effect is extremely weak and I'm just getting started there are so many Mysteries and
+### Ramifications of Five-Dimensional Space
+58:23
+things that we still don't understand that I believe can be explained by this new way of thinking of dimensions for
+58:30
+example the cumulative displacement of fourth dimensional space can help explain modified Newtonian Dynamics and
+58:36
+why it works so well at large scales because it takes us from measuring gravity discreetly to having so much of effect wave particle duality can be
+58:42
+explained by higher dimensional Properties or Dimensions displacement can eliminate much of the need for dark matter or dark energy anti-gravity can
+58:48
+now be better understood as a contradiction of fourth dimensional institutional space
+### Conclusion and What Comes Next
+59:06
+so to wrap up let me emphasize that this is not the end of my theory this is the
+59:12
+beginning of my theory I'm not trying to sell you on five Dimensions but rather a
+59:18
+whole new way to think about Dimensions uh was was similar albeit increasingly
+59:24
+complex reasoning I feel confident that I could probably get up to about eight but none of that will matter if I can't
+59:30
+get five Dimensions to click so I am pausing uh partly because this
+59:37
+is taking a lot of work it's a lot of time but I want to take a minute and see if just this idea of one more dimension
+59:44
+can uh uh if if people find it Illuminating before I continue
+59:51
+I would also be thrilled if more of you experience physicists out there uh uh
+59:56
+more of you math geniuses if this Sparks an idea in your head or you know if it
+1:00:02
+seems to be clicking to you I'd love for you guys to try and jump ahead of me here or throw any ideas or suggestions
+1:00:08
+back my way uh but I do have one thing I'm going to throw out as a clue for what lies ahead
+1:00:16
+for the past few decades we have been trying to explain gravity and general relativity with quantum mechanics
+1:00:24
+but what I believe is possible is that with this reinterpretation of dimensions
+1:00:31
+we can explain quantum mechanics through general relativity or
+1:00:38
+dimensional relativity I'm still workshopping the names as I have hopefully Illustrated we don't need
+1:00:45
+a Quantum dimension for Gravity to explain why we can't see it we just need
+1:00:50
+to adjust our awareness and examine our assumptions of what a dimension should be
+1:00:56
+I will continue to flush out this idea I am going to make more videos in the series but it's going to take a while
+1:01:03
+um and hopefully uh in the meantime I get some feedback and questions I will do small follow-up videos on you know if
+1:01:10
+I get some great questions or anything that's worth responding to you know obviously I'm not going to make
+1:01:16
+something for hahaha that's stupid yeah whatever um in the meantime you can look forward
+1:01:23
+to my next chapter which is going to be time as the spatial Dimension thanks for
+1:01:29
+taking the time to listen to me try and make sense of our universe and all its
+1:01:35
+weird phenomena [Music]
+1:01:42
+finding gravity with gravity you have to already have gravity to understand the analogy of gravity pulling something
+### Outtakes
+1:01:49
+down into a funnel to represent gravity oh that was a fine way to say it
+
