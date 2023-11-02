@@ -352,22 +352,14 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 
 
 ### My Proposal
-4:24
-I would like to propose a different way of thinking about dimensions and space
-4:30
-itself so that we can finally observe identify test and understand extra dimensions for
-4:39
-this video though I'm going to be focusing on that Fifth Dimension and
-4:44
-after giving this a lot of thought I believe the reason we have gone for over a hundred years since Einstein without
-4:51
-being able to understand where this extra Dimension is or be able to make any progress on this
-4:58
-comes down to one image one single idea that has been pounded into our brains
-5:05
-ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
-5:13
-similar to a bowling ball on a trampoline or a little bit like this
+4:24 I would like to propose a different way of thinking about dimensions and space
+4:30 itself so that we can finally observe identify test and understand extra dimensions for
+4:39 this video though I'm going to be focusing on that Fifth Dimension and
+4:44 after giving this a lot of thought I believe the reason we have gone for over a hundred years since Einstein without
+4:51 being able to understand where this extra Dimension is or be able to make any progress on this
+4:58 comes down to one image one single idea that has been pounded into our brains
+5:05 ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
+5:13 similar to a bowling ball on a trampoline or a little bit like this
 5:19....................cont
 
 
@@ -376,178 +368,109 @@ similar to a bowling ball on a trampoline or a little bit like this
 
 
 ### Setting Expectations
-5:36
-all right before we dive in let me talk a little bit about what to expect from this video
-5:42
-I am focusing the first half of this video on Concepts I think everyone can
-5:47
-follow along with and then the second half of the video is going to dive more into the math and the evidence I have
-5:53
-put chapter markers and descriptions so that wherever you find yourself uh at
-6:00
-your level of science you can kind of skip around and and watch this video as you feel like you prefer to for those of
-6:08
-you who are here for the click bait thumbnail yes I really am going to talk about how you can perceive five
-6:14
-Dimensions however it is also my intention to make this video a pitch for a real scientific theory which I hope
-6:22
-can fill in the gaps between quantum mechanics and general relativity I call it the unifying theory of dimensional
-6:29
-geometry and interaction or the universe is a really weird shape all that said I
-6:35
-do have to start somewhere uh I am assuming that you're watching this video with a basic knowledge of general
-6:41
-relativity and quantum mechanics enough that you kind of already know the conflicts between the two
-6:47
-if that's not you but you're still interested in this video I have included Below in the description links to
-6:53
-different content creators on YouTube who explain the ideas of general relativity and quantum mechanics I
-6:59
-believe in a very accessible way there are some great content creators on YouTube when it comes to science and the............cont
+5:36 all right before we dive in let me talk a little bit about what to expect from this video
+5:42 I am focusing the first half of this video on Concepts I think everyone can
+5:47 follow along with and then the second half of the video is going to dive more into the math and the evidence I have
+5:53 put chapter markers and descriptions so that wherever you find yourself uh at
+6:00 your level of science you can kind of skip around and and watch this video as you feel like you prefer to for those of
+6:08 you who are here for the click bait thumbnail yes I really am going to talk about how you can perceive five
+6:14 Dimensions however it is also my intention to make this video a pitch for a real scientific theory which I hope
+6:22 can fill in the gaps between quantum mechanics and general relativity I call it the unifying theory of dimensional
+6:29 geometry and interaction or the universe is a really weird shape all that said I
+6:35 do have to start somewhere uh I am assuming that you're watching this video with a basic knowledge of general
+6:41 relativity and quantum mechanics enough that you kind of already know the conflicts between the two
+6:47 if that's not you but you're still interested in this video I have included Below in the description links to
+6:53 different content creators on YouTube who explain the ideas of general relativity and quantum mechanics I
+6:59 believe in a very accessible way there are some great content creators on YouTube when it comes to science and the............cont
 
 
 
 ### "Thank You" to YouTube Science Content Creators
-7:06
-people I've linked to below not only do a great job they're often very fun but most of all they're very accurate in
-7:12
-what they present and I just want to take a minute to give a shout out to a few of my favorites uh Sabine
-7:19
-hasenfelder I hope I'm saying that right probably the most sane voice in physics
-7:25
-right now parth G does excellent math tutorials when it comes to relativity
-7:30
-and quantum mechanics and many things also is the person who has personally made me realize that the plural of math
-7:38
-is maths and no one can convince me otherwise at this point maths it's just fun to say
-7:44
-uh three blue one brown great place to go for any math tutorials uh minute
-7:50
-physics also does a great job with stick figures and fun illustrations uh the
-7:55
-science Asylum is probably the uh I'm pretty sure he's going for the next Bill Nye the Science Guy and he does a pretty
-8:01
-good job at it and Dr Don Lincoln from fermilab also a great job in helping you
-8:07
-understand where we really are what we understand what we don't these are all great content creators and while I
-8:13
-recommend these channels I do want to make it clear I haven't spoken to any of these people before doing this video I
-8:19
-have no idea if any of them would even want to be associated with this or me personally so don't assume just because
-8:26
-I'm recommending them that that there's any endorsement or anything here so that being said uh now that you're all caught
-8:32
-up we're gonna dive into it and I hope you enjoy foreign [Music]....cont
+7:06 people I've linked to below not only do a great job they're often very fun but most of all they're very accurate in
+7:12 what they present and I just want to take a minute to give a shout out to a few of my favorites uh Sabine
+7:19 hasenfelder I hope I'm saying that right probably the most sane voice in physics
+7:25 right now parth G does excellent math tutorials when it comes to relativity
+7:30 and quantum mechanics and many things also is the person who has personally made me realize that the plural of math
+7:38 is maths and no one can convince me otherwise at this point maths it's just fun to say
+7:44 uh three blue one brown great place to go for any math tutorials uh minute
+7:50 physics also does a great job with stick figures and fun illustrations uh the
+7:55 science Asylum is probably the uh I'm pretty sure he's going for the next Bill Nye the Science Guy and he does a pretty
+8:01 good job at it and Dr Don Lincoln from fermilab also a great job in helping you
+8:07 understand where we really are what we understand what we don't these are all great content creators and while I
+8:13 recommend these channels I do want to make it clear I haven't spoken to any of these people before doing this video I
+8:19 have no idea if any of them would even want to be associated with this or me personally so don't assume just because
+8:26 I'm recommending them that that there's any endorsement or anything here so that being said uh now that you're all caught
+8:32 up we're gonna dive into it and I hope you enjoy foreign [Music]....cont
 
 
 
 
 
 ### Chapter 1: Dimensional Concepts
-8:43
-Edwin Abbott wrote the book Flatland in this book creatures live in a
-8:49
-two-dimensional World identified by shaped circles squares and during the book they interact with
-8:55
-creatures from one dimension and creatures from three dimensions and while he originally wrote this book
-9:01
-to be a social commentary the book also opened up our imagination into thinking
-9:07
-about what it would be like to experience objects or or phenomenon from extra dimensions in our reality
-9:14
-in 1980 Carl Sagan did a bit on four dimensions in his show Cosmos on PBS
-9:21
-that segment inspired me a lot which is part of the reason why I started going down this Rabbit Hole by breaking down
-9:27
-these ideas and having them in our minds as we move forward it'll make it easier to understand how we can perceive these
-9:34
-extra dimensions so let's start with the simplest idea and that idea is that each dimension...........cont
+8:43 Edwin Abbott wrote the book Flatland in this book creatures live in a
+8:49 two-dimensional World identified by shaped circles squares and during the book they interact with
+8:55 creatures from one dimension and creatures from three dimensions and while he originally wrote this book
+9:01 to be a social commentary the book also opened up our imagination into thinking
+9:07 about what it would be like to experience objects or or phenomenon from extra dimensions in our reality
+9:14 in 1980 Carl Sagan did a bit on four dimensions in his show Cosmos on PBS
+9:21 that segment inspired me a lot which is part of the reason why I started going down this Rabbit Hole by breaking down
+9:27 these ideas and having them in our minds as we move forward it'll make it easier to understand how we can perceive these
+9:34 extra dimensions so let's start with the simplest idea and that idea is that each dimension...........cont
 
 
 
 
 
 ### Dimensional Concept 1: Dimensional Stacking
-9:42
-stacks on the other so you have one dimension you have a
-9:48
-line two Dimensions we take that line we stack it up we get a square
-9:55
-how do we stack a cube this is how most people tend to draw a tesseract or the
-10:01
-idea of a fourth dimensional Cube it's basically kind of like a cube inside of a cube just with a lot more lines I have
-10:07
-a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size...cont
+9:42 stacks on the other so you have one dimension you have a
+9:48 line two Dimensions we take that line we stack it up we get a square
+9:55 how do we stack a cube this is how most people tend to draw a tesseract or the
+10:01 idea of a fourth dimensional Cube it's basically kind of like a cube inside of a cube just with a lot more lines I have
+10:07 a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size...cont
 
 
 
 
 
 ### Dimensional Concept 2: Distance Difference
-10:15
-change with dimensional perspective for example two objects can be right next to each
-10:22
-other in two dimensions and yet in three dimensions they're actually extremely
-10:28
-far apart people like playing with this on Instagram all the time by taking pictures of them pinching the Eiffel
-10:35
-Tower in their fingers concept number three higher Dimension objects can only be................cont
-
-
+10:15 change with dimensional perspective for example two objects can be right next to each
+10:22 other in two dimensions and yet in three dimensions they're actually extremely
+10:28 far apart people like playing with this on Instagram all the time by taking pictures of them pinching the Eiffel
+10:35 Tower in their fingers concept number three higher Dimension objects can only be................cont
+ 
 
 
 
 ### Dimensional Concept 3: Dimensional Observation
-10:42
-observed in lower Dimensions through relative motion this one starts getting
-10:48
-tricky let me explain if I live in a two-dimensional World a flat land
-10:53
-and a three-dimensional object let's say a ball comes through my world that ball
-10:59
-is going to appear out of nowhere as a DOT it's going to grow into a circle and
-11:06
-then that circle is going to shrink and it's going to disappear now the only way I have any ability to
-11:13
-tell how big that object was or or understand the shape of it
-11:19
-is by how it changes over time concept number four..............cont
-
-
+10:42 observed in lower Dimensions through relative motion this one starts getting
+10:48 tricky let me explain if I live in a two-dimensional World a flat land
+10:53 and a three-dimensional object let's say a ball comes through my world that ball
+10:59 is going to appear out of nowhere as a DOT it's going to grow into a circle and
+11:06 then that circle is going to shrink and it's going to disappear now the only way I have any ability to
+11:13 tell how big that object was or or understand the shape of it
+11:19 is by how it changes over time concept number four..............cont
+ 
 
 
 ### Dimensional Concept 4: Dimensional Geometry
-11:24
-we could perceive multiple objects in a lower Dimension that are actually a
-11:31
-single object in a higher dimension and the only way we know
-11:37
-that those multiple objects in a lower Dimension are actually one object
-11:42
-is if interacting with one of the objects affects the other this concept
-11:47
-alone can explain some of the Strange Behaviors that we see in quantum mechanics I won't go into it now we'll
-11:55
-get to that later entanglement concept number five.................cont
-
-
+11:24 we could perceive multiple objects in a lower Dimension that are actually a
+11:31 single object in a higher dimension and the only way we know
+11:37 that those multiple objects in a lower Dimension are actually one object
+11:42 is if interacting with one of the objects affects the other this concept
+11:47 alone can explain some of the Strange Behaviors that we see in quantum mechanics I won't go into it now we'll
+11:55 get to that later entanglement concept number five.................cont
+ 
 
 
 
 
 ### Dimensional Concept 5: Space vs Objects
-12:01
-Dimensions can be experienced as objects or in space and and what here's what I
-12:07
-mean by that when we try to think of multi-dimensional objects we often try to think of you know cubes and
-12:12
-tesseracts objects but a dimension can also be space
-12:18
-it can be something that you're inside of so when we're thinking about Dimensions
-12:23
-let's keep in mind that we can experience something from an extra Dimension as an object
-12:30
-but also as space we are inside of and that's going to be important as we move..................cont
+12:01 Dimensions can be experienced as objects or in space and and what here's what I
+12:07 mean by that when we try to think of multi-dimensional objects we often try to think of you know cubes and
+12:12 tesseracts objects but a dimension can also be space
+12:18 it can be something that you're inside of so when we're thinking about Dimensions
+12:23 let's keep in mind that we can experience something from an extra Dimension as an object
+12:30 but also as space we are inside of and that's going to be important as we move..................cont
 
 
 
@@ -557,116 +480,67 @@ but also as space we are inside of and that's going to be important as we move..
 
 
 ### Dimensional Concept 6: Limited Dimensions
-12:36
-forward concept number six a dimension can be limited but still be
-12:42
-everywhere at once now this is one of the hardest things for people to get so I'm going to try
-12:47
-really hard here to make it easy we live in a three-dimensional world and at least as far as we're normally aware
-12:52
-those three dimensions are infinite the universe seems to infinitely go this way in this way in this way as far as we can
-13:00
-tell it just keeps going well think about if you lived in a two-dimensional world you would still
-13:05
-think the universe was infinite because the two Dimensions that you interact with every day go on forever but what if
-13:13
-you took a two-dimensional world and added just a little bit of a third dimension I call this the ant farm
-13:19
-Dimension to the most part the ants kind of just have two Dimensions but that third dimension is really small like
-13:25
-maybe an inch to the ants point of view they wouldn't think of that third dimension as a dimension they would do
-13:32
-kind of what we do with time they wouldn't think of their world as three-dimensional they would think of it as two plus one because the rules for
-13:40
-that third dimension are different than it is for the other two it's short all right concept number seven and here's.................cont
+12:36 forward concept number six a dimension can be limited but still be
+12:42 everywhere at once now this is one of the hardest things for people to get so I'm going to try
+12:47 really hard here to make it easy we live in a three-dimensional world and at least as far as we're normally aware
+12:52 those three dimensions are infinite the universe seems to infinitely go this way in this way in this way as far as we can
+13:00 tell it just keeps going well think about if you lived in a two-dimensional world you would still
+13:05 think the universe was infinite because the two Dimensions that you interact with every day go on forever but what if
+13:13 you took a two-dimensional world and added just a little bit of a third dimension I call this the ant farm
+13:19 Dimension to the most part the ants kind of just have two Dimensions but that third dimension is really small like
+13:25 maybe an inch to the ants point of view they wouldn't think of that third dimension as a dimension they would do
+13:32 kind of what we do with time they wouldn't think of their world as three-dimensional they would think of it as two plus one because the rules for
+13:40 that third dimension are different than it is for the other two it's short all right concept number seven and here's.................cont
 
 
 
 
 
 ### Dimensional Concept 7: Distribution of Energy
-13:47
-where we're getting really deep the total energy of a closed system if
-13:53
-distributed equally across all dimensions each Dimension will contain
-13:59
-exponentially less energy you could also see this in stunts you know stunt man
-14:05
-falling off a building that's a straight down one-dimensional Force body floor by
-14:10
-adding a matte outside of it that Force becomes distributed across a large
-14:16
-three-dimensional surface so this idea of how Force
-14:22
-gets concentrated as you go lower and lower in Dimensions but spread out the more Dimensions you express that force
-14:28
-in is very important to remember and I'm just going to jump to one thing
-14:33
-right off the bat that's how a nuclear bomb works I mean the whole reason E equals m c square is
-14:42
-a reality and that we can take something as teeny tiny as a hydrogen atom
-14:48
-and break it apart and get devastating city-wide destructive force is because
-14:55
-Force that is being expressed over many many
-15:00
-dimensions all of a sudden becomes expressed only in R3 and when that happens it's a lot worse
-15:09
-and those are seven dimensional Concepts
+13:47 where we're getting really deep the total energy of a closed system if
+13:53 distributed equally across all dimensions each Dimension will contain
+13:59 exponentially less energy you could also see this in stunts you know stunt man
+14:05 falling off a building that's a straight down one-dimensional Force body floor by
+14:10 adding a matte outside of it that Force becomes distributed across a large
+14:16 three-dimensional surface so this idea of how Force
+14:22 gets concentrated as you go lower and lower in Dimensions but spread out the more Dimensions you express that force
+14:28 in is very important to remember and I'm just going to jump to one thing
+14:33 right off the bat that's how a nuclear bomb works I mean the whole reason E equals m c square is
+14:42 a reality and that we can take something as teeny tiny as a hydrogen atom
+14:48 and break it apart and get devastating city-wide destructive force is because
+14:55 Force that is being expressed over many many
+15:00 dimensions all of a sudden becomes expressed only in R3 and when that happens it's a lot worse
+15:09 and those are seven dimensional Concepts
 
 
 
 
 
 ### Chapter 2: Gravity Misconceptions
-15:17
-all right so we're getting to the good stuff but we still need to take a minute and talk about some misconceptions on
-15:22
-gravity remember when we talked about the bowling ball on a trampoline earlier
-15:29
-no no no we already went through that people love this analogy for Gravity because it feels good it's most people's
-15:36
-first introduction to the idea of Curves based time both show a round thing going
-15:42
-around around things it's familiar while all physicists agree it is a rough
-15:49
-illustration of what's going on with gravity the deeper problem is that it is completely backwards base time doesn't
-15:57
-form a vortex at all that is a fundamental misinterpretation of general relativity instead of a bowling ball on
-16:05
-a trampoline a more accurate analogy would be a bowling ball in jello wait no
-16:11
-sorry more like a bowling ball in a box of jello so no matter what level of
-16:17
-familiarity you have with general relativity your reaction at this point probably ranges from a Stern eyebrow
-16:24
-raise to possibly yelling at the screen well good you should be skeptical but
-16:30
-don't worry I brought receipts if you ask most people to describe gravity gravity they probably say something like
-16:36
-this gravity is the force that pulls us down our more sciencey people might say
-16:43
-gravity is a force that causes objects with mass to attract one another both
-16:48
-these statements are almost completely wrong amazing every word of what you just said
-16:55
-was wrong gravity is not a force it's an effect this is not my opinion this is
-17:03
-the point this is the meaning of general relativity so let me pause to see that there's a lot about gravity
-17:10
-and general relativity that gets misunderstood lost or forgotten in these
-17:16
-discussions we are going to take a minute to review what general relativity taught us regarding our misconceptions
-17:23
-of gravity I want to make it clear at this point that this is not my a part of my theory
-17:29
-this is not my opinion there will be a label at the bottom of the screen so that you
-17:35
-know at what point I'm switching from just talking about things that the science Community already knows to when
-17:42
-I'm getting into the stuff I'm proposing so as crazy as these next few things may
-17:48
-seem just know all right so misconception number one like I said gravity is not a force
+15:17 all right so we're getting to the good stuff but we still need to take a minute and talk about some misconceptions on
+15:22 gravity remember when we talked about the bowling ball on a trampoline earlier
+15:29 no no no we already went through that people love this analogy for Gravity because it feels good it's most people's
+15:36 first introduction to the idea of Curves based time both show a round thing going
+15:42 around around things it's familiar while all physicists agree it is a rough
+15:49 illustration of what's going on with gravity the deeper problem is that it is completely backwards base time doesn't
+15:57 form a vortex at all that is a fundamental misinterpretation of general relativity instead of a bowling ball on
+16:05 a trampoline a more accurate analogy would be a bowling ball in jello wait no
+16:11 sorry more like a bowling ball in a box of jello so no matter what level of
+16:17 familiarity you have with general relativity your reaction at this point probably ranges from a Stern eyebrow
+16:24 raise to possibly yelling at the screen well good you should be skeptical but
+16:30 don't worry I brought receipts if you ask most people to describe gravity gravity they probably say something like
+16:36 this gravity is the force that pulls us down our more sciencey people might say
+16:43 gravity is a force that causes objects with mass to attract one another both
+16:48 these statements are almost completely wrong amazing every word of what you just said
+16:55 was wrong gravity is not a force it's an effect this is not my opinion this is
+17:03 the point this is the meaning of general relativity so let me pause to see that there's a lot about gravity
+17:10 and general relativity that gets misunderstood lost or forgotten in these
+17:16 discussions we are going to take a minute to review what general relativity taught us regarding our misconceptions
+17:23 of gravity I want to make it clear at this point that this is not my a part of my theory
+17:29 this is not my opinion there will be a label at the bottom of the screen so that you
+17:35 know at what point I'm switching from just talking about things that the science Community already knows to when
+17:42 I'm getting into the stuff I'm proposing so as crazy as these next few things may
+17:48 seem just know all right so misconception number one like I said gravity is not a force
 
 
 
@@ -674,36 +548,26 @@ seem just know all right so misconception number one like I said gravity is not 
 
 
 ### Misconception 1: "Gravity is a force"
-17:55
-gravity is actually a phenomenon produced by two main effects uh the
-18:01
-first one is time dilation most of what we call gravity is actually the effect
-18:07
-of time moving slower in a gravitational field think of a row boat where a person
-18:13
-on one side is a lot weaker than the person on the other this unequal motion
-18:19
-on both sides of the boat represents a lot of what happens when things enter
-18:25
-into an orbit or gravitational field they start turning as one part starts
-18:30
-going slower than the other That's What Causes That kind of pull effect the next thing that causes what we feel is
-18:37
-gravity is the curve of space-time so the the time dilation I'm referring
-18:43
-to that's not an on off switch the way that works is it's more like a gradient meaning that The Closer you are
-18:50
-to the center of gravity the more time slows down so because of that gradient that creates something that
-18:57
-in general relativity we call geodesics and it requires a lot of math it's a lot
-19:04
-of what this equation here for general relativity is about so those two
-19:09
-phenomenon together time dilation and the curve of space time that's what
-19:15
-actually causes gravity now again if you're struggling with this idea I will have uh references Below in the
-19:21
-description so you can see people that just spend a whole lot of time just on this one thing we fall towards the Earth
+17:55 gravity is actually a phenomenon produced by two main effects uh the
+18:01 first one is time dilation most of what we call gravity is actually the effect
+18:07 of time moving slower in a gravitational field think of a row boat where a person
+18:13 on one side is a lot weaker than the person on the other this unequal motion
+18:19 on both sides of the boat represents a lot of what happens when things enter
+18:25 into an orbit or gravitational field they start turning as one part starts
+18:30 going slower than the other That's What Causes That kind of pull effect the next thing that causes what we feel is
+18:37 gravity is the curve of space-time so the the time dilation I'm referring
+18:43 to that's not an on off switch the way that works is it's more like a gradient meaning that The Closer you are
+18:50 to the center of gravity the more time slows down so because of that gradient that creates something that
+18:57 in general relativity we call geodesics and it requires a lot of math it's a lot
+19:04 of what this equation here for general relativity is about so those two
+19:09 phenomenon together time dilation and the curve of space time that's what
+19:15 actually causes gravity now again if you're struggling with this idea I will have uh references Below in the
+19:21 description so you can see people that just spend a whole lot of time just on this one thing we fall towards the Earth
+
+
+
+
+
 ### Misconception 2: "We 'fall' towards the Earth"
 19:28
 well that's that's wrong I mean it's what we experience it's what we see but again according to general
