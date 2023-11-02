@@ -320,27 +320,7 @@ lot lot of promising math Behind these ideas but the question remains
 4:13
 because we can't test it if we can't see it if we can't observe it how do we know
 4:18
-they're there other than just hey the math kind of fits so this is what I'm going to talk about today
-### My Proposal
-4:24
-I would like to propose a different way of thinking about dimensions and space
-4:30
-itself so that we can finally observe identify test and understand extra dimensions for
-4:39
-this video though I'm going to be focusing on that Fifth Dimension and
-4:44
-after giving this a lot of thought I believe the reason we have gone for over a hundred years since Einstein without
-4:51
-being able to understand where this extra Dimension is or be able to make any progress on this
-4:58
-comes down to one image one single idea that has been pounded into our brains
-5:05
-ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
-5:13
-similar to a bowling ball on a trampoline or a little bit like this
-5:19
-
-
+they're there other than just hey the math kind of fits so this is what I'm going to talk about today...cont
 
 
 
@@ -365,6 +345,32 @@ Kaluza's idea was revolutionary, but it also faced challenges. One of the primar
 Despite these challenges, Kaluza's proposal laid the groundwork for further developments in theoretical physics. His ideas inspired subsequent researchers, including Oskar Klein, who suggested that the fifth dimension could be compactified and small, addressing the question of its apparent absence in our everyday experiences. The Kaluza-Klein theory, which combines general relativity with extra dimensions, became a significant precursor to more modern theories, such as string theory.
 
 In summary, Theodore Kaluza's proposal introduced the concept of extra dimensions in the context of Einstein's general theory of relativity. While it faced initial skepticism and questions about the nature of the fifth dimension, it played a crucial role in advancing theoretical physics and contributed to the development of subsequent theories exploring hidden dimensions and the fundamental nature of the universe.
+
+
+
+
+
+### My Proposal
+4:24
+I would like to propose a different way of thinking about dimensions and space
+4:30
+itself so that we can finally observe identify test and understand extra dimensions for
+4:39
+this video though I'm going to be focusing on that Fifth Dimension and
+4:44
+after giving this a lot of thought I believe the reason we have gone for over a hundred years since Einstein without
+4:51
+being able to understand where this extra Dimension is or be able to make any progress on this
+4:58
+comes down to one image one single idea that has been pounded into our brains
+5:05
+ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
+5:13
+similar to a bowling ball on a trampoline or a little bit like this
+5:19....................cont
+
+
+
 
 
 
@@ -396,7 +402,10 @@ if that's not you but you're still interested in this video I have included Belo
 6:53
 different content creators on YouTube who explain the ideas of general relativity and quantum mechanics I
 6:59
-believe in a very accessible way there are some great content creators on YouTube when it comes to science and the
+believe in a very accessible way there are some great content creators on YouTube when it comes to science and the............cont
+
+
+
 ### "Thank You" to YouTube Science Content Creators
 7:06
 people I've linked to below not only do a great job they're often very fun but most of all they're very accurate in
@@ -427,7 +436,11 @@ have no idea if any of them would even want to be associated with this or me per
 8:26
 I'm recommending them that that there's any endorsement or anything here so that being said uh now that you're all caught
 8:32
-up we're gonna dive into it and I hope you enjoy foreign [Music]
+up we're gonna dive into it and I hope you enjoy foreign [Music]....cont
+
+
+
+
 
 ### Chapter 1: Dimensional Concepts
 8:43
@@ -447,7 +460,12 @@ that segment inspired me a lot which is part of the reason why I started going d
 9:27
 these ideas and having them in our minds as we move forward it'll make it easier to understand how we can perceive these
 9:34
-extra dimensions so let's start with the simplest idea and that idea is that each dimension
+extra dimensions so let's start with the simplest idea and that idea is that each dimension...........cont
+
+
+
+
+
 ### Dimensional Concept 1: Dimensional Stacking
 9:42
 stacks on the other so you have one dimension you have a
@@ -458,7 +476,12 @@ how do we stack a cube this is how most people tend to draw a tesseract or the
 10:01
 idea of a fourth dimensional Cube it's basically kind of like a cube inside of a cube just with a lot more lines I have
 10:07
-a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size
+a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size...cont
+
+
+
+
+
 ### Dimensional Concept 2: Distance Difference
 10:15
 change with dimensional perspective for example two objects can be right next to each
@@ -467,7 +490,12 @@ other in two dimensions and yet in three dimensions they're actually extremely
 10:28
 far apart people like playing with this on Instagram all the time by taking pictures of them pinching the Eiffel
 10:35
-Tower in their fingers concept number three higher Dimension objects can only be
+Tower in their fingers concept number three higher Dimension objects can only be................cont
+
+
+
+
+
 ### Dimensional Concept 3: Dimensional Observation
 10:42
 observed in lower Dimensions through relative motion this one starts getting
@@ -482,7 +510,11 @@ then that circle is going to shrink and it's going to disappear now the only way
 11:13
 tell how big that object was or or understand the shape of it
 11:19
-is by how it changes over time concept number four
+is by how it changes over time concept number four..............cont
+
+
+
+
 ### Dimensional Concept 4: Dimensional Geometry
 11:24
 we could perceive multiple objects in a lower Dimension that are actually a
@@ -495,7 +527,13 @@ is if interacting with one of the objects affects the other this concept
 11:47
 alone can explain some of the Strange Behaviors that we see in quantum mechanics I won't go into it now we'll
 11:55
-get to that later entanglement concept number five
+get to that later entanglement concept number five.................cont
+
+
+
+
+
+
 ### Dimensional Concept 5: Space vs Objects
 12:01
 Dimensions can be experienced as objects or in space and and what here's what I
@@ -508,7 +546,15 @@ it can be something that you're inside of so when we're thinking about Dimension
 12:23
 let's keep in mind that we can experience something from an extra Dimension as an object
 12:30
-but also as space we are inside of and that's going to be important as we move
+but also as space we are inside of and that's going to be important as we move..................cont
+
+
+
+
+
+
+
+
 ### Dimensional Concept 6: Limited Dimensions
 12:36
 forward concept number six a dimension can be limited but still be
@@ -531,7 +577,12 @@ maybe an inch to the ants point of view they wouldn't think of that third dimens
 13:32
 kind of what we do with time they wouldn't think of their world as three-dimensional they would think of it as two plus one because the rules for
 13:40
-that third dimension are different than it is for the other two it's short all right concept number seven and here's
+that third dimension are different than it is for the other two it's short all right concept number seven and here's.................cont
+
+
+
+
+
 ### Dimensional Concept 7: Distribution of Energy
 13:47
 where we're getting really deep the total energy of a closed system if
@@ -561,6 +612,11 @@ Force that is being expressed over many many
 dimensions all of a sudden becomes expressed only in R3 and when that happens it's a lot worse
 15:09
 and those are seven dimensional Concepts
+
+
+
+
+
 ### Chapter 2: Gravity Misconceptions
 15:17
 all right so we're getting to the good stuff but we still need to take a minute and talk about some misconceptions on
@@ -610,6 +666,12 @@ know at what point I'm switching from just talking about things that the science
 I'm getting into the stuff I'm proposing so as crazy as these next few things may
 17:48
 seem just know all right so misconception number one like I said gravity is not a force
+
+
+
+
+
+
 ### Misconception 1: "Gravity is a force"
 17:55
 gravity is actually a phenomenon produced by two main effects uh the
