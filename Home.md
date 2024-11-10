@@ -1382,6 +1382,9 @@ finding gravity with gravity you have to already have gravity to understand the 
 ### Outtakes
 1:01:49
 down into a funnel to represent gravity oh that was a fine way to say it
+/////////end //////////////////
+
+
 
 
 ### Creating anti-gravity through time manipulation could involve the following speculative approach:
