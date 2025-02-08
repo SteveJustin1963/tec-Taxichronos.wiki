@@ -1844,10 +1844,6 @@ Would you like **a numerical example** using real-world EM power levels? 🔥
 
 # I have calculated the **T55 energy density levels** for different **power sources, interaction volumes, and coupling efficiencies**. You can now explore the results in the displayed table. Let me know if you want to refine the parameters or visualize the data. 🚀
 
-```
-5D Energy Density Levels
-
-
 
 [5D_Energy_Density_Levels.csv](https://github.com/user-attachments/files/18719058/5D_Energy_Density_Levels.csv)
 
