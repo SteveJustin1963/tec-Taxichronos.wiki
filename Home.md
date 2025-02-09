@@ -57,6 +57,22 @@ I need to punch a stable wormhole." ), technically known as Einstein-Rosen bridg
 ## John Titor 
 claiming to be an American military time traveler from 2036 https://en.wikipedia.org/wiki/John_Titor
 
+![image](https://github.com/user-attachments/assets/a38a42a4-cc8d-4980-b799-3ee0da9334ee)
+![image](https://github.com/user-attachments/assets/a396c3e5-c0ae-4e3c-b05d-b8e124fabcde)
+![image](https://github.com/user-attachments/assets/7e9634c6-85df-43ba-9ed2-fab7eaef8894)
+![image](https://github.com/user-attachments/assets/6ff5b105-642e-4476-9e6b-031968d22796)
+![image](https://github.com/user-attachments/assets/32c98c2f-a260-44a9-84e3-c44b0f2cef6e)
+![image](https://github.com/user-attachments/assets/cba211f9-d1b5-4d4e-993f-58076ebb9a84)
+![image](https://github.com/user-attachments/assets/7ef30c06-38fa-47f2-b4b7-31356d5826d6)
+![image](https://github.com/user-attachments/assets/a584cb6e-973c-4411-83da-3e47831c110b)
+![image](https://github.com/user-attachments/assets/799d63be-40af-4f69-be6e-0a53202d9915)
+![image](https://github.com/user-attachments/assets/484dab65-e8e8-4bee-9e4d-b10e39d373f0)
+![image](https://github.com/user-attachments/assets/3193f8e1-7b7c-4d11-924a-b5a826d0aa17)
+![image](https://github.com/user-attachments/assets/1b3edc8f-a9f7-4df8-93a1-f8da55b892a2)
+
+
+
+
 ## Gumby and Professor Kapp 
 has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. https://www.imdb.com/title/tt1404994/
 
@@ -139,29 +155,6 @@ looking at the image of the tubes, looks like a cascade of some sort, to amplify
 
 
 
-# Scales - SI prefixes
-```
-10^24	yotta	Y
-10^21	zetta	Z
-10^18	exa	E
-10^15	peta	P
-10^12	tera	T
-10^9	giga	G
-10^6	mega	M
-10^3	kilo	k
-10^2	hecto	h
-10^1	deka	da
-10^-1	deci	d
-10^-2	centi	c
-10^-3	milli	m
-10^-6	micro	µ
-10^-9	nano	n
-10^-12	pico	p
-10^-15	femto	f
-10^-18	atto	a
-10^-21	zepto	z
-10^-24	yocto	y
-```
 
 
 #  Radio Time Machine - receive AM radio waves from 24 hrs in the future ?
