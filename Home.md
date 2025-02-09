@@ -270,11 +270,12 @@ int main () {
 }
 ```
 
-# Chris The Brain - Chapter 1-4: Rethinking General Relativity as 5 Dimensions of Physics 
+# Chris The Brain 
+- Chapter 1-4: Rethinking General Relativity as 5 Dimensions of Physics 
 - A Unifying Theory of Gravity transcript  
 
 
-### Teaser
+## Teaser
 0:00
 however Newton's law of universal gravitation isn't actually a universal law if you've heard of it you've
 0:07
@@ -284,10 +285,7 @@ the coolest ideas is the idea that gravity might inhabit extra Dimensions this i
 0:20
 for curved space-time but I think this demo is misleading
 
-
-
-
-### Introduction
+## Introduction
 0:27 in 1905 Einstein gave us the equation for mass
 0:33 energy equivalence in 1915 he gave us his theory of special and
 0:40 general relativity a hundred years later and we're still struggling with the
@@ -711,30 +709,18 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 35:38 do is to draw a fourth dimensional object by taking a three-dimensional Cube and adding a bunch of lines to it
 35:46 the the drawing itself illustrates the absurdity of trying to draw extra
 35:52 Dimensions with the ones we are already familiar with for perspective this would be like a
-36:00 
-two-dimensional being drawing a cube like this there is a hint of truth of course in
-36:06 
-both of these but the reality is still far away we're never going to understand
-36:12 
-extra Dimensions by taking our three-dimensional graphs and just sticking more arrows onto it I'm gonna
-36:20 
-go here maybe here there here oh maybe it's here the fourth dimension is not on the graph the fourth dimension is
-36:27 
-through the graph just like a 3D extension on a 2d plane
-36:34 
-the fourth dimension extends space in a way we can only perceive by relative
-36:39 
-time and motion in truth we already know what a tesseract looks like it actually looks
-36:46 
-like this this one we have length width height so
-36:53 
-three dimensions but it also has weight I mean not much it's wood but it has
-36:58 
-weight if it were just a three-dimensional Cube it would have no weight because it's
-37:04 
-just three dimensions the only place a three-dimensional Cube exists is in math or in a computer simulation that's why
-37:10 
-video games are so weird and full of clipping errors but let's take this for a minute and now
+36:00 two-dimensional being drawing a cube like this there is a hint of truth of course in
+36:06 both of these but the reality is still far away we're never going to understand
+36:12 extra Dimensions by taking our three-dimensional graphs and just sticking more arrows onto it I'm gonna
+36:20 go here maybe here there here oh maybe it's here the fourth dimension is not on the graph the fourth dimension is
+36:27 through the graph just like a 3D extension on a 2d plane
+36:34 the fourth dimension extends space in a way we can only perceive by relative
+36:39 time and motion in truth we already know what a tesseract looks like it actually looks
+36:46 like this this one we have length width height so
+36:53 three dimensions but it also has weight I mean not much it's wood but it has
+36:58 weight if it were just a three-dimensional Cube it would have no weight because it's
+37:04 just three dimensions the only place a three-dimensional Cube exists is in math or in a computer simulation that's why
+37:10 video games are so weird and full of clipping errors but let's take this for a minute and now
 37:17 
 think about it and let's put the theoretical Tesseract right here so Cube
 37:23 
