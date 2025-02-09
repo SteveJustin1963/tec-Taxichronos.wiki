@@ -1,3 +1,13 @@
+# Ref
+- https://en.wikipedia.org/wiki/Time_in_physics
+- https://spaceplace.nasa.gov/time-travel/en/
+- https://www.bbc.com/news/science-environment-44771942
+- https://en.wikipedia.org/wiki/Causality_(physics)
+- https://physics.stackexchange.com/questions/356936/causality-and-speed-of-light
+- https://en.wikipedia.org/wiki/Closed_timelike_curve
+- https://www.tutorialspoint.com/compile_cpp_online.php
+- https://github.com/SteveJustin1963/tec-Taxichronos/wiki
+
 # Scales - SI prefixes
 ```
 10^24	yotta	Y
@@ -22,13 +32,6 @@
 10^-24	yocto	y
 ```
 
-# Ref
-- https://en.wikipedia.org/wiki/Time_in_physics
-- https://spaceplace.nasa.gov/time-travel/en/
-- https://www.bbc.com/news/science-environment-44771942
-- https://en.wikipedia.org/wiki/Causality_(physics)
-- https://physics.stackexchange.com/questions/356936/causality-and-speed-of-light
-- https://en.wikipedia.org/wiki/Closed_timelike_curve
 
 
 # Notes
