@@ -1,7 +1,13 @@
-## Notes
+# ref
+- https://en.wikipedia.org/wiki/Time_in_physics
+- https://spaceplace.nasa.gov/time-travel/en/
+- https://www.bbc.com/news/science-environment-44771942
+- https://en.wikipedia.org/wiki/Causality_(physics)
+- https://physics.stackexchange.com/questions/356936/causality-and-speed-of-light
+- https://en.wikipedia.org/wiki/Closed_timelike_curve
 
-Options
 
+# Notes
 - Do nothing, the future is inevitable, you will travel into the future at a normal rate. Read the news to see what happend, maybe with predictions into the future. 
 - Move faster and time dilates, a small increment into the future relative to your surroundings.   
 - "Does time actually exist? Time is a prime conflict between relativity and quantum mechanics, measured and malleable in relativity while assumed as background (and not an observable) in quantum mechanics. To many physicists, while we experience time as psychologically real, time is not fundamentally real. (https://www.space.com/29859-the-illusion-of-time.html)
@@ -19,20 +25,16 @@ Options
 - Time travel via suspended animation, sleep, coma duration, death-resurrections, teleportation.  
 - Dr. Gene Kim (UC Berkeley & PBI) Bible Preacher; Time Travel in the Bible? https://www.youtube.com/watch?v=7cYeAsPlt7I&ab_channel=REALBibleBelievers
 
-### ref
-- https://en.wikipedia.org/wiki/Time_in_physics
-- https://spaceplace.nasa.gov/time-travel/en/
-- https://www.bbc.com/news/science-environment-44771942
-- https://en.wikipedia.org/wiki/Causality_(physics)
-- https://physics.stackexchange.com/questions/356936/causality-and-speed-of-light
-- https://en.wikipedia.org/wiki/Closed_timelike_curve
 
 
 
-##  Fiction
-- Doctor Who chronicled the adventures of an eccentric time-traveling scientist from the remote planet Gallifrey, home of the Time Lords. The Doctor, a Time Lord himself, traveled through time and space in his unique craft a Type 40 time travel capsule, the TARDIS, a machine for investigating Time and Relative Dimensions In Space. As such a research platforms for gathering historical data about the universe. TARDISes are specifically designed to never change history. Larger on the inside than on the outside, can change its outer dimensions and inner layout, is impregnable and telepathic. It dematerialize at one point in space and time, travels through the Time Vortex and re-materialize at another point in space and time neigh instantaneously. In order for a TARDIS to function, it needs to exist in a universe where the construction of closed timelike curves (CTCs) is possible. A closed timelike curve is defined by instances where the time dimension curves back on itself creating a closed loop. But it can be stymied by "fixed points in time" whose temporal nature have been so corrupted the TARDIS can no longer easily go there. 
+
+#  Fiction
+## Doctor Who 
+chronicled the adventures of an eccentric time-traveling scientist from the remote planet Gallifrey, home of the Time Lords. The Doctor, a Time Lord himself, traveled through time and space in his unique craft a Type 40 time travel capsule, the TARDIS, a machine for investigating Time and Relative Dimensions In Space. As such a research platforms for gathering historical data about the universe. TARDISes are specifically designed to never change history. Larger on the inside than on the outside, can change its outer dimensions and inner layout, is impregnable and telepathic. It dematerialize at one point in space and time, travels through the Time Vortex and re-materialize at another point in space and time neigh instantaneously. In order for a TARDIS to function, it needs to exist in a universe where the construction of closed timelike curves (CTCs) is possible. A closed timelike curve is defined by instances where the time dimension curves back on itself creating a closed loop. But it can be stymied by "fixed points in time" whose temporal nature have been so corrupted the TARDIS can no longer easily go there. 
 
 The technical steps to make a TARDIS are:
+
 1. Find a region of spacetime with a closed timelike curve (https://en.wikipedia.org/wiki/Closed_timelike_curve), one must first determine the spacetime metric. This can be done by solving the Einstein field equations (https://en.wikipedia.org/wiki/Einstein_field_equations 
 ![image](https://user-images.githubusercontent.com/58069246/168058527-059185c5-cedf-4ed0-b000-d507f974d12c.png)
  ). And also the https://en.wikipedia.org/wiki/Quantum_mechanics_of_time_travel 
@@ -40,22 +42,38 @@ The technical steps to make a TARDIS are:
 ![image](https://user-images.githubusercontent.com/58069246/168062330-704050a1-c22e-473c-854d-0db10ad7b84a.png) where 
 ![image](https://user-images.githubusercontent.com/58069246/168062596-f0499cfe-726e-41cc-a003-78920d99b5af.png)
 . Once the spacetime metric is known, one can then look for regions where the metric allows for closed timelike curves. A spacetime metric is a mathematical way of describing the geometry of spacetime. It can be used to determine the spacetime interval between two events, as well as the proper time experienced by an observer moving along a given world line.
+
 2. Enter the region of spacetime with a closed timelike curve, one must first find a way to travel to that region. This may be possible by using a wormhole ("...this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity 
 I need to punch a stable wormhole." ), technically known as Einstein-Rosen bridges (https://en.wikipedia.org/wiki/Wormhole 
 ![image](https://user-images.githubusercontent.com/58069246/168058185-2348dd3e-6615-46da-88c9-53e481f3a3ee.png)
 ) or other means of travel. Also wormholes and entanglement describe the same thing. ER=EPR. “ER=EPR tells us that the immensely complicated network of entangled subsystems that comprises the universe is also an immensely complicated (and technically complex) network of Einstein-Rosen bridges,” and quantum mechanics and gravity are tightly related,
+
 3. Once in the region of spacetime with a closed timelike curve, one must then follow the curve. This can be done by moving along the curve in a manner consistent with the spacetime metric.
+
 4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. See step 2. This may be possible by using a wormhole  or other means of travel.
 
 
 
-- John Titor claiming to be an American military time traveler from 2036 https://en.wikipedia.org/wiki/John_Titor
-- Gumby and Professor Kapp has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. https://www.imdb.com/title/tt1404994/
-- Timeless TV Series[2016–2018] tells the story of a mysterious criminal who steals a secret state-of-the-art time machine, intent on destroying America as we know it by changing the past. The only hope is an unexpected team: a scientist, a soldier and a history professor, who must use the machine's prototype to travel back in time to critical events. While they must make every effort not to affect the past themselves, they must also stay one step ahead of this dangerous fugitive. https://www.imdb.com/title/tt5511582/  
-- The Time Machine 1960, the original, On January 5, 1900, a disheveled looking H.G. Wells - George to his friends - arrives late to his own dinner party. He tells his guests of his travels in his time machine, the work about which his friends knew. They were also unbelieving, and skeptical of any practical use if it did indeed work. George knew that his machine was stationary in geographic position, but he did not account for changes in what happens over time to that location. He also learns that the machine is not impervious and he is not immune to those who do not understand him or the machine's purpose. George tells his friends that he did not find the Utopian society he so wished had developed. He mentions specifically a civilization several thousand years into the future which consists of the subterranean morlocks and the surface dwelling eloi, who on first glance lead a carefree life. Despite all these issues, love can still bloom over the spread of millennia. https://www.imdb.com/title/tt0054387/
-- The Time Machine 2002, based on the classic sci-fi novel by H.G. Wells, in The Time Machine the scientist and inventor, Alexander Hartdegen, is determined to prove that time travel is possible. His determination is turned to desperation by a personal tragedy that now drives him to want to change the past. Testing his theories with a time machine of his own invention, Hartdegen is hurtled 800,000 years into the future, where he discovers that mankind has divided into the hunter and the hunted. https://www.imdb.com/title/tt0268695/
-- In Back to the Future 1985, Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling plutonium-powered DeLorean invented by his close friend, the eccentric scientist Doc Brown. The breakthrough tech was the Flux-Capacitor. 
+## John Titor 
+claiming to be an American military time traveler from 2036 https://en.wikipedia.org/wiki/John_Titor
+
+## Gumby and Professor Kapp 
+has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. https://www.imdb.com/title/tt1404994/
+
+## Timeless TV Series[2016–2018] 
+tells the story of a mysterious criminal who steals a secret state-of-the-art time machine, intent on destroying America as we know it by changing the past. The only hope is an unexpected team: a scientist, a soldier and a history professor, who must use the machine's prototype to travel back in time to critical events. While they must make every effort not to affect the past themselves, they must also stay one step ahead of this dangerous fugitive. https://www.imdb.com/title/tt5511582/  
+
+## The Time Machine 1960
+the original, On January 5, 1900, a disheveled looking H.G. Wells - George to his friends - arrives late to his own dinner party. He tells his guests of his travels in his time machine, the work about which his friends knew. They were also unbelieving, and skeptical of any practical use if it did indeed work. George knew that his machine was stationary in geographic position, but he did not account for changes in what happens over time to that location. He also learns that the machine is not impervious and he is not immune to those who do not understand him or the machine's purpose. George tells his friends that he did not find the Utopian society he so wished had developed. He mentions specifically a civilization several thousand years into the future which consists of the subterranean morlocks and the surface dwelling eloi, who on first glance lead a carefree life. Despite all these issues, love can still bloom over the spread of millennia. https://www.imdb.com/title/tt0054387/
+
+## The Time Machine 2002
+based on the classic sci-fi novel by H.G. Wells, in The Time Machine the scientist and inventor, Alexander Hartdegen, is determined to prove that time travel is possible. His determination is turned to desperation by a personal tragedy that now drives him to want to change the past. Testing his theories with a time machine of his own invention, Hartdegen is hurtled 800,000 years into the future, where he discovers that mankind has divided into the hunter and the hunted. https://www.imdb.com/title/tt0268695/
+
+## Back to the Future 1985
+Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling plutonium-powered DeLorean invented by his close friend, the eccentric scientist Doc Brown. The breakthrough tech was the Flux-Capacitor. 
+
 https://www.imdb.com/title/tt0088763/
+
 ```
 Marty McFly:
 So does it run on regular unleaded gasoline?
@@ -75,29 +93,53 @@ Doc, you don't just walk into a store and buy plutonium... did you rip that off?
 Dr. Emmett Brown:
 Shhhhhh. Of course. ...
 ```
-- The Philadelphia Experiment 2012, a secret government research project tries reviving the World War II "Philadelphia Experiment," which was an attempt to create a cloaking device to render warships invisible. When the experiment succeeds, it brings back the original ship (the Eldridge) that disappeared during the first test in 1943 - which brings death and destruction to the 21st century. It's up to the sole survivor (Lea) of the first experiment and his granddaughter (Ullerup) to stop it. https://www.imdb.com/title/tt2039399/
-- Clockstoppers 2002, a teenager accidentally activates a machine that enables him to speed up his body so that other people seem to be standing still. Until now, Zak Gibbs' greatest challenge has been finding a way to buy a car. But when he discovers an odd wristwatch amidst his father's various inventions and slips it on, something very strange happens. The world around him seemingly comes to a stop; giving the effect that everyone has come to a stop. Zak quickly learns how to manipulate the device, and he and his quick-witted, beautiful new friend, Francesca, have some real fun. What they soon realize, though, is they are not alone in hypertime. https://www.imdb.com/title/tt0157472/
-- Deja Vu 2006, in the wake of a devastating terrorist attack on a slow New Orleans ferry, the A.T.F. special agent, Doug Carlin, joins an experimental top-secret government program to find the bomber. Designed to bend the very fabric of time, this state-of-the-art technology enables the user to observe a detailed representation of what happened four days and six hours in the past, tracking the target's every move prior to the attack.  https://www.imdb.com/title/tt0453467/
-- The Tomorrow War 2021. The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. https://www.imdb.com/title/tt9777666/
-- Lost in Space 1998. Will's prize-winning science experiment involving time travel goes largely unnoticed by John. Will theorizes they are distortions in time, as his experiment predicted, but John ignores his input. Exploring the time bubble, he and West encounter a future version of Will and a robot he rebuilt with the saved intelligence. Constructing a time machine, the future Will intends to return to Earth to prevent Jupiter II from launching. https://www.imdb.com/title/tt0120738/
-- Men in Black 3 2012. The Time-jump device was a piece of time travel technology, a watch, invented by Obadiah Price. MIB made time travel illegal throughout the universe. https://www.imdb.com/title/tt1409024/
-- The Time Tunnel TV Series 1966–1967. Project Tic-Toc, a multi-billion dollar government installation buried beneath the desert. They have invented a Time Tunnel, which will allow people to visit anywhere in time and space. https://www.imdb.com/title/tt0060036/
-- Mordecai tries to fix his bad kiss with Margaret by using Rigby's time machine, a sphere that takes verbal input then press the button. https://www.imdb.com/title/tt2363416/
-- Futurama. Fry agrees to travel one minute into the future in Farnsworth's new time machine right before a big date with Leela, but they wind up going far into the future with no way to go back in time. https://www.imdb.com/title/tt1630896/
-- Futurama. A mishap involving a microwave oven and a supernova throws the Planet Express staff back in time to Roswell, New Mexico in 1947, where Fry has a fateful encounter with his grandparents, Dr. Zoidberg meets Pres. Truman and Leela & Prof. Farnsworth wreck an Air Force base. https://www.imdb.com/title/tt0756888/
-- The Invisible Boy 1957. Dr Green who worked for the Stoneman Institute of Mathematics had apparently developed a time machine and he had retrieved a future technology from around 2309, including a highly advanced robot which uses optical feedback circuits. There is a photograph on the wall in the workshop room depicting Robbie disembarking the the United Planets star-ship C-57-D spacecraft landing at Chicago Spaceport dated 2309. https://www.imdb.com/title/tt0050546/ Its is the same return to Earth of the space cruiser from planet Altair IV in the movie Forbidden Planet 1956 and the arrival of `Robby the Robot` built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer. https://www.imdb.com/title/tt0049223/
+## The Philadelphia Experiment 2012
+a secret government research project tries reviving the World War II "Philadelphia Experiment," which was an attempt to create a cloaking device to render warships invisible. When the experiment succeeds, it brings back the original ship (the Eldridge) that disappeared during the first test in 1943 - which brings death and destruction to the 21st century. It's up to the sole survivor (Lea) of the first experiment and his granddaughter (Ullerup) to stop it. https://www.imdb.com/title/tt2039399/
+
+## Clockstoppers 2002
+a teenager accidentally activates a machine that enables him to speed up his body so that other people seem to be standing still. Until now, Zak Gibbs' greatest challenge has been finding a way to buy a car. But when he discovers an odd wristwatch amidst his father's various inventions and slips it on, something very strange happens. The world around him seemingly comes to a stop; giving the effect that everyone has come to a stop. Zak quickly learns how to manipulate the device, and he and his quick-witted, beautiful new friend, Francesca, have some real fun. What they soon realize, though, is they are not alone in hypertime. https://www.imdb.com/title/tt0157472/
+
+## Deja Vu 2006
+in the wake of a devastating terrorist attack on a slow New Orleans ferry, the A.T.F. special agent, Doug Carlin, joins an experimental top-secret government program to find the bomber. Designed to bend the very fabric of time, this state-of-the-art technology enables the user to observe a detailed representation of what happened four days and six hours in the past, tracking the target's every move prior to the attack.  https://www.imdb.com/title/tt0453467/
+
+## The Tomorrow War 2021
+ The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. https://www.imdb.com/title/tt9777666/
+
+## Lost in Space 1998
+ Will's prize-winning science experiment involving time travel goes largely unnoticed by John. Will theorizes they are distortions in time, as his experiment predicted, but John ignores his input. Exploring the time bubble, he and West encounter a future version of Will and a robot he rebuilt with the saved intelligence. Constructing a time machine, the future Will intends to return to Earth to prevent Jupiter II from launching. https://www.imdb.com/title/tt0120738/
+
+## Men in Black 3 2012
+ The Time-jump device was a piece of time travel technology, a watch, invented by Obadiah Price. MIB made time travel illegal throughout the universe. https://www.imdb.com/title/tt1409024/
+
+## The Time Tunnel TV Series 1966–1967
+ Project Tic-Toc, a multi-billion dollar government installation buried beneath the desert. They have invented a Time Tunnel, which will allow people to visit anywhere in time and space. https://www.imdb.com/title/tt0060036/
+
+## The Regular Show
+Mordecai tries to fix his bad kiss with Margaret by using Rigby's time machine, a sphere that takes verbal input then press the button. https://www.imdb.com/title/tt2363416/
+
+## Futurama
+- Fry agrees to travel one minute into the future in Farnsworth's new time machine right before a big date with Leela, but they wind up going far into the future with no way to go back in time. https://www.imdb.com/title/tt1630896/
+- A mishap involving a microwave oven and a supernova throws the Planet Express staff back in time to Roswell, New Mexico in 1947, where Fry has a fateful encounter with his grandparents, Dr. Zoidberg meets Pres. Truman and Leela & Prof. Farnsworth wreck an Air Force base. https://www.imdb.com/title/tt0756888/
+
+## The Invisible Boy 1957
+Dr Green who worked for the Stoneman Institute of Mathematics had apparently developed a time machine and he had retrieved a future technology from around 2309, including a highly advanced robot which uses optical feedback circuits. There is a photograph on the wall in the workshop room depicting Robbie disembarking the the United Planets star-ship C-57-D spacecraft landing at Chicago Spaceport dated 2309. https://www.imdb.com/title/tt0050546/ Its is the same return to Earth of the space cruiser from planet Altair IV in the movie Forbidden Planet 1956 and the arrival of `Robby the Robot` built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer. https://www.imdb.com/title/tt0049223/
 
 ![INFVaJT](https://user-images.githubusercontent.com/58069246/202956254-fc5bded9-a9d9-4621-aab5-30cdd3824c84.jpg)
 
 
+## Star Trek (S1E28) -
+Mnemonic memory circuit
+- https://en.wikipedia.org/wiki/The_City_on_the_Edge_of_Forever
+- https://www.youtube.com/watch?v=EGnMW-VJmws
 
-- Mnemonic memory circuit, Star Trek (S1E28), https://en.wikipedia.org/wiki/The_City_on_the_Edge_of_Forever, https://www.youtube.com/watch?v=EGnMW-VJmws, the device is some sort of cascading circuit using vacuum tubes, the output signal stream is fed into Tricorder then shown on its screen. Inputting mnemonic search parameters into the Tricorder allows its computer to filter the signal into various video streams from the future. 
+The device is some sort of cascading circuit using vacuum tubes, the output signal stream is fed into Tricorder then shown on its screen. Inputting mnemonic search parameters into the Tricorder allows its computer to filter the signal into various video streams from the future. 
 looking at the image of the tubes, looks like a cascade of some sort, to amplify? to delay? to filter? to store and buffer? makes u think!
+
 ![](https://github.com/SteveJustin1963/tec-Taxichronos/blob/main/pics/star-trek-1-28-Thecityontheedgeofforeverhd600.jpg)
- 
 
 
-## In case you need it ... Scale - SI prefixes
+
+# Scales - SI prefixes
 ```
 10^24	yotta	Y
 10^21	zetta	Z
@@ -122,13 +164,14 @@ looking at the image of the tubes, looks like a cascade of some sort, to amplify
 ```
 
 
-###  simple time machine to receive am radio waves from 24 hrs into the future ?
+#  Radio Time Machine - receive AM radio waves from 24 hrs in the future ?
 
 The easiest way to make a simple time machine to receive am radio waves from 24 hrs into the future is to use a radio receiver and a time machine. expand the time machine part. A radio receiver is a device that can receive AM radio signals. These signals are sent out by radio stations and contain information about the station, the song that is playing, and other information. explain how to make the time machine part
+
 To make the time machine part, you will need to use a material that can bend time. This can be done by using a wormhole, or by using a material with negative refractive index.  expand the explanation for "using a material with negative refractive index".
 
-## Negative refractive index 
-materials are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
+# Negative refractive index materials 
+are those that bend light in the opposite direction to how it would normally bend. This means that if you shine a light through a negative refractive index material, the light will bend backwards. This effect can be used to create a time machine. If you shine a light through a negative refractive index material, the light will take longer to reach the other side than it would if the material was not there. This means that if you shine a light through a negative refractive index material and then look at the light that comes out the other side, you will be seeing the light as it was in the past.
 
 ## To make this machine, 
 you will need to build a box out of the negative refractive index material. The light will enter the box through a hole in the side, and will then bounce around inside the box until it exits through another hole in the side. This process will take longer than if the light was just travelling in a straight line, so the light that comes out of the box will be from the past. and how it will work
@@ -139,9 +182,12 @@ The machine will only be able to receive signals from the future that are within
 -end-
 
 
-## classic electron, non relativistic
+# classic electron, non relativistic
+
 The code appears to define some variables related to an electron and calculate the energy transferred to it based on a given voltage. It also outputs the speed of the electron. However, it's missing the calculation of kinetic energy of electron using the mass and velocity given.
+
 It seems to be a non-relativistic approach as it doesn't consider any relativistic effects on mass and energy of the electron.
+
 ```
 #include <iostream>
 #include <math.h>
@@ -159,8 +205,9 @@ int main () {
   return 0;
 }
 ```
-## kinetic energy
-corrected code that calculates the kinetic energy of the electron using its mass and velocity: The kinetic energy of the electron is calculated using the equation KE = (1/2)mv^2, where KE is the kinetic energy, m is the mass of the electron, and v is the velocity of the electron. Then the kinetic energy is printed out.
+# kinetic energy corrected code 
+that calculates the kinetic energy of the electron using its mass and velocity: The kinetic energy of the electron is calculated using the equation KE = (1/2)mv^2, where KE is the kinetic energy, m is the mass of the electron, and v is the velocity of the electron. Then the kinetic energy is printed out.
+
 ```
 #include <iostream>
 #include <math.h>
@@ -180,10 +227,11 @@ int main () {
   return 0;
 }
 ```
-## relativistic effects
-to include relativistic effects, we need to use the formula for the total energy of a particle with mass, which is given by E = mc^2 + (1/2)mv^2. This formula accounts for the increase in mass due to the particle's velocity, which is a relativistic effect. Here's the code that includes this modification: code uses the formula KE = mc^2(sqrt(1-(v^2/c^2))-1) to calculate the kinetic energy of the electron, taking into account the relativistic effects on the mass of the electron.
-It also includes the constant speed of light, c, to make the calculation accurate.
+
+# relativistic effects
+so to include relativistic effects, we need to use the formula for the total energy of a particle with mass, which is given by E = mc^2 + (1/2)mv^2. This formula accounts for the increase in mass due to the particle's velocity, which is a relativistic effect. Here's the code that includes this modification: code uses the formula KE = mc^2(sqrt(1-(v^2/c^2))-1) to calculate the kinetic energy of the electron, taking into account the relativistic effects on the mass of the electron. It also includes the constant speed of light, c, to make the calculation accurate.
 Keep in mind that this formula is only valid for small velocities compared to the speed of light.
+
 ```
 #include <iostream>
 #include <math.h>
@@ -205,12 +253,8 @@ int main () {
 }
 ```
 
-
-
-
-
-## Chris The Brain - Chapter 1-4: Rethinking General Relativity as 5 Dimensions of Physics - A Unifying Theory of Gravity
-transcript  
+# Chris The Brain - Chapter 1-4: Rethinking General Relativity as 5 Dimensions of Physics 
+- A Unifying Theory of Gravity transcript  
 
 
 ### Teaser
@@ -227,47 +271,28 @@ for curved space-time but I think this demo is misleading
 
 
 ### Introduction
-0:27
-in 1905 Einstein gave us the equation for mass
-0:33
-energy equivalence in 1915 he gave us his theory of special and
-0:40
-general relativity a hundred years later and we're still struggling with the
-0:47
-things these theories have taught us about our world the universe and reality these theories taught us that everything
-0:55
-is made of energy that time is relative that nothing can exceed the speed of
-1:00
-light and that gravity which we think of often as a force is actually an effect
-1:07
-from the curve of space and relativity coming together into what we now call
-1:13
-space time all of these ideas Einstein showed the world we're on top of the
-1:19
-fact that the previous few decades around the late 1800s we were already beginning to discover the world of
-1:25
-quantum mechanics this is the world of atoms electron subatomic particles
-1:31
-electromagnetic waves and this gave to us a new way to look at our world because we started to realize
-1:37
-that everything around us is mostly empty space with teeny tiny little particles pushing and pulling against
-1:44
-each other which is a mind-blowing idea but the Pinnacle of our consternation
-1:51
-is the fact that the math that we have for general relativity and quantum
-1:56
-mechanics both seem to do a great job at describing the world around us but they
-2:04
-don't get along while general relativity helps us understand gravity and it helps
-2:10
-us understand relative time we don't see gravity in quantum
-2:16
-mechanics and quantum mechanics is struggling to help us understand where gravity comes from because our thinking
-2:22
-is quantum mechanics should at some level explain everything and even though
-2:28
-these theories don't seem to get along the truth is they influence each other
+0:27 in 1905 Einstein gave us the equation for mass
+0:33 energy equivalence in 1915 he gave us his theory of special and
+0:40 general relativity a hundred years later and we're still struggling with the
+0:47 things these theories have taught us about our world the universe and reality these theories taught us that everything
+0:55 is made of energy that time is relative that nothing can exceed the speed of
+1:00 light and that gravity which we think of often as a force is actually an effect
+1:07 from the curve of space and relativity coming together into what we now call
+1:13 space time all of these ideas Einstein showed the world we're on top of the
+1:19 fact that the previous few decades around the late 1800s we were already beginning to discover the world of
+1:25 quantum mechanics this is the world of atoms electron subatomic particles
+1:31 electromagnetic waves and this gave to us a new way to look at our world because we started to realize
+1:37 that everything around us is mostly empty space with teeny tiny little particles pushing and pulling against
+1:44 each other which is a mind-blowing idea but the Pinnacle of our consternation
+1:51 is the fact that the math that we have for general relativity and quantum
+1:56 mechanics both seem to do a great job at describing the world around us but they
+2:04 don't get along while general relativity helps us understand gravity and it helps
+2:10 us understand relative time we don't see gravity in quantum
+2:16 mechanics and quantum mechanics is struggling to help us understand where gravity comes from because our thinking
+2:22 is quantum mechanics should at some level explain everything and even though
+2:28 these theories don't seem to get along the truth is they influence each other
 
+## analysis
 The statement you provided touches on several complex mathematical concepts that arise from both the theory of relativity and quantum mechanics. Here's a list of the key mathematical ideas and areas involved:
 
 1. **E=mc² (Mass-Energy Equivalence)**: This is the famous equation from Einstein's special theory of relativity that shows how energy (E) and mass (m) are related, where c is the speed of light in a vacuum. This requires algebra and an understanding of the conservation of energy.
@@ -287,43 +312,26 @@ The statement you provided touches on several complex mathematical concepts that
 Each of these areas requires a sophisticated level of mathematical understanding, and together they form the backbone of theoretical physics that describes the fundamental nature of our universe. Integrating these theories into a single framework, often referred to as the quest for a "Theory of Everything," is one of the greatest challenges in modern physics, requiring potentially new and undiscovered mathematics.
 
 
-### Current Theories of Extra Dimensions
-2:33
-our first hope at making sense of these two theories came from a colleague of Albert Einstein
-2:41
-his name was Theodore Kaluza he proposed in 1921 that the implication of general
-2:48
-relativity as Einstein laid it out is that our world is in four dimensions and when I say four I mean three plus one
-2:56
-you know length width height and we have time and the reason we say plus one is because time is weird and we don't seem
-3:02
-to understand it as a demand to Loser proposed that we have in fact five dimensions
-3:08
-um maybe best Representatives four plus one that idea was so promising Einstein
-3:14
-told him at first glance I like your idea enormously while the math seemed
-3:20
-promising the biggest objection at the time to cluse's idea of five Dimensions is that okay if there is five Dimensions
-3:30
-where is it great question in 1926 Oscar
-3:35
-Klein offered an answer maybe The Fifth Dimension is there but it's very very
-3:40
-small it's a Quantum Dimension this became what we know today as the cluesa
-3:46
-Klein Theory the idea of quantum Dimensions Dimensions that are really really small hung around in theoretical
-3:52
-physics with a kind of cult following the more popular version of this idea today is string theory which postulates
-4:00
-not five Dimensions but 10 11 or even as high as 27 Dimensions again there is a
-4:07
-lot lot of promising math Behind these ideas but the question remains
-4:13
-because we can't test it if we can't see it if we can't observe it how do we know
-4:18
-they're there other than just hey the math kind of fits so this is what I'm going to talk about today...cont
-
-
+## Current Theories of Extra Dimensions
+2:33 our first hope at making sense of these two theories came from a colleague of Albert Einstein
+2:41 his name was Theodore Kaluza he proposed in 1921 that the implication of general
+2:48 relativity as Einstein laid it out is that our world is in four dimensions and when I say four I mean three plus one
+2:56 you know length width height and we have time and the reason we say plus one is because time is weird and we don't seem
+3:02 to understand it as a demand to Loser proposed that we have in fact five dimensions
+3:08 um maybe best Representatives four plus one that idea was so promising Einstein
+3:14 told him at first glance I like your idea enormously while the math seemed
+3:20 promising the biggest objection at the time to cluse's idea of five Dimensions is that okay if there is five Dimensions
+3:30 where is it great question in 1926 Oscar
+3:35 Klein offered an answer maybe The Fifth Dimension is there but it's very very
+3:40 small it's a Quantum Dimension this became what we know today as the cluesa
+3:46 Klein Theory the idea of quantum Dimensions Dimensions that are really really small hung around in theoretical
+3:52 physics with a kind of cult following the more popular version of this idea today is string theory which postulates
+4:00 not five Dimensions but 10 11 or even as high as 27 Dimensions again there is a
+4:07 lot lot of promising math Behind these ideas but the question remains
+4:13 because we can't test it if we can't see it if we can't observe it how do we know
+4:18 they're there other than just hey the math kind of fits so this is what I'm going to talk about today...cont
+ 
+## analysis
 
 Theodore Kaluza's proposal, which emerged in 1921, was a groundbreaking concept in the realm of theoretical physics. Kaluza was a colleague of Albert Einstein, and his proposal sought to extend and modify the existing framework of Einstein's general theory of relativity. Here's an expansion on Theodore Kaluza's proposal:
 
@@ -348,10 +356,7 @@ Despite these challenges, Kaluza's proposal laid the groundwork for further deve
 In summary, Theodore Kaluza's proposal introduced the concept of extra dimensions in the context of Einstein's general theory of relativity. While it faced initial skepticism and questions about the nature of the fifth dimension, it played a crucial role in advancing theoretical physics and contributed to the development of subsequent theories exploring hidden dimensions and the fundamental nature of the universe.
 
 
-
-
-
-### My Proposal
+## My Proposal
 4:24 I would like to propose a different way of thinking about dimensions and space
 4:30 itself so that we can finally observe identify test and understand extra dimensions for
 4:39 this video though I'm going to be focusing on that Fifth Dimension and
@@ -360,14 +365,8 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 4:58 comes down to one image one single idea that has been pounded into our brains
 5:05 ever since this started you learn it in school you see it on YouTube it's everywhere and it's the idea somewhat
 5:13 similar to a bowling ball on a trampoline or a little bit like this
-5:19....................cont
 
-
-
-
-
-
-### Setting Expectations
+## Setting Expectations
 5:36 all right before we dive in let me talk a little bit about what to expect from this video
 5:42 I am focusing the first half of this video on Concepts I think everyone can
 5:47 follow along with and then the second half of the video is going to dive more into the math and the evidence I have
@@ -383,9 +382,7 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 6:53 different content creators on YouTube who explain the ideas of general relativity and quantum mechanics I
 6:59 believe in a very accessible way there are some great content creators on YouTube when it comes to science and the............cont
 
-
-
-### "Thank You" to YouTube Science Content Creators
+## "Thank You" to YouTube Science Content Creators
 7:06 people I've linked to below not only do a great job they're often very fun but most of all they're very accurate in
 7:12 what they present and I just want to take a minute to give a shout out to a few of my favorites uh Sabine
 7:19 hasenfelder I hope I'm saying that right probably the most sane voice in physics
@@ -402,11 +399,7 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 8:26 I'm recommending them that that there's any endorsement or anything here so that being said uh now that you're all caught
 8:32 up we're gonna dive into it and I hope you enjoy foreign [Music]....cont
 
-
-
-
-
-### Chapter 1: Dimensional Concepts
+## Chapter 1: Dimensional Concepts
 8:43 Edwin Abbott wrote the book Flatland in this book creatures live in a
 8:49 two-dimensional World identified by shaped circles squares and during the book they interact with
 8:55 creatures from one dimension and creatures from three dimensions and while he originally wrote this book
@@ -417,69 +410,46 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 9:27 these ideas and having them in our minds as we move forward it'll make it easier to understand how we can perceive these
 9:34 extra dimensions so let's start with the simplest idea and that idea is that each dimension...........cont
 
-
-
-
-
-### Dimensional Concept 1: Dimensional Stacking
+## Dimensional Concept 1: Dimensional Stacking
 9:42 stacks on the other so you have one dimension you have a
 9:48 line two Dimensions we take that line we stack it up we get a square
 9:55 how do we stack a cube this is how most people tend to draw a tesseract or the
 10:01 idea of a fourth dimensional Cube it's basically kind of like a cube inside of a cube just with a lot more lines I have
-10:07 a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size...cont
+10:07 a better solution to this but we won't get into that right now just keep that image in your head for the moment concept number two distance and size
 
-
-
-
-
-### Dimensional Concept 2: Distance Difference
+## Dimensional Concept 2: Distance Difference
 10:15 change with dimensional perspective for example two objects can be right next to each
 10:22 other in two dimensions and yet in three dimensions they're actually extremely
 10:28 far apart people like playing with this on Instagram all the time by taking pictures of them pinching the Eiffel
-10:35 Tower in their fingers concept number three higher Dimension objects can only be................cont
+10:35 Tower in their fingers concept number three higher Dimension objects can only be
  
-
-
-
-### Dimensional Concept 3: Dimensional Observation
+## Dimensional Concept 3: Dimensional Observation
 10:42 observed in lower Dimensions through relative motion this one starts getting
 10:48 tricky let me explain if I live in a two-dimensional World a flat land
 10:53 and a three-dimensional object let's say a ball comes through my world that ball
 10:59 is going to appear out of nowhere as a DOT it's going to grow into a circle and
 11:06 then that circle is going to shrink and it's going to disappear now the only way I have any ability to
 11:13 tell how big that object was or or understand the shape of it
-11:19 is by how it changes over time concept number four..............cont
- 
+11:19 is by how it changes over time concept number four 
 
 
-### Dimensional Concept 4: Dimensional Geometry
+## Dimensional Concept 4: Dimensional Geometry
 11:24 we could perceive multiple objects in a lower Dimension that are actually a
 11:31 single object in a higher dimension and the only way we know
 11:37 that those multiple objects in a lower Dimension are actually one object
 11:42 is if interacting with one of the objects affects the other this concept
 11:47 alone can explain some of the Strange Behaviors that we see in quantum mechanics I won't go into it now we'll
-11:55 get to that later entanglement concept number five.................cont
+11:55 get to that later entanglement concept number five
  
-
-
-
-
-### Dimensional Concept 5: Space vs Objects
+## Dimensional Concept 5: Space vs Objects
 12:01 Dimensions can be experienced as objects or in space and and what here's what I
 12:07 mean by that when we try to think of multi-dimensional objects we often try to think of you know cubes and
 12:12 tesseracts objects but a dimension can also be space
 12:18 it can be something that you're inside of so when we're thinking about Dimensions
 12:23 let's keep in mind that we can experience something from an extra Dimension as an object
-12:30 but also as space we are inside of and that's going to be important as we move..................cont
+12:30 but also as space we are inside of and that's going to be important as we move
 
-
-
-
-
-
-
-
-### Dimensional Concept 6: Limited Dimensions
+## Dimensional Concept 6: Limited Dimensions
 12:36 forward concept number six a dimension can be limited but still be
 12:42 everywhere at once now this is one of the hardest things for people to get so I'm going to try
 12:47 really hard here to make it easy we live in a three-dimensional world and at least as far as we're normally aware
@@ -490,13 +460,9 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 13:19 Dimension to the most part the ants kind of just have two Dimensions but that third dimension is really small like
 13:25 maybe an inch to the ants point of view they wouldn't think of that third dimension as a dimension they would do
 13:32 kind of what we do with time they wouldn't think of their world as three-dimensional they would think of it as two plus one because the rules for
-13:40 that third dimension are different than it is for the other two it's short all right concept number seven and here's.................cont
+13:40 that third dimension are different than it is for the other two it's short all right concept number seven and here's
 
-
-
-
-
-### Dimensional Concept 7: Distribution of Energy
+## Dimensional Concept 7: Distribution of Energy
 13:47 where we're getting really deep the total energy of a closed system if
 13:53 distributed equally across all dimensions each Dimension will contain
 13:59 exponentially less energy you could also see this in stunts you know stunt man
@@ -512,11 +478,7 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 15:00 dimensions all of a sudden becomes expressed only in R3 and when that happens it's a lot worse
 15:09 and those are seven dimensional Concepts
 
-
-
-
-
-### Chapter 2: Gravity Misconceptions
+## Chapter 2: Gravity Misconceptions
 15:17 all right so we're getting to the good stuff but we still need to take a minute and talk about some misconceptions on
 15:22 gravity remember when we talked about the bowling ball on a trampoline earlier
 15:29 no no no we already went through that people love this analogy for Gravity because it feels good it's most people's
@@ -542,12 +504,7 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 17:42 I'm getting into the stuff I'm proposing so as crazy as these next few things may
 17:48 seem just know all right so misconception number one like I said gravity is not a force
 
-
-
-
-
-
-### Misconception 1: "Gravity is a force"
+## Misconception 1: "Gravity is a force"
 17:55 gravity is actually a phenomenon produced by two main effects uh the
 18:01 first one is time dilation most of what we call gravity is actually the effect
 18:07 of time moving slower in a gravitational field think of a row boat where a person
@@ -564,383 +521,235 @@ In summary, Theodore Kaluza's proposal introduced the concept of extra dimension
 19:15 actually causes gravity now again if you're struggling with this idea I will have uh references Below in the
 19:21 description so you can see people that just spend a whole lot of time just on this one thing we fall towards the Earth
 
+## Misconception 2: "We 'fall' towards the Earth"
+19:28 well that's that's wrong I mean it's what we experience it's what we see but again according to general
+19:35 relativity and what we've learned about physics it's actually not accurate basically uh what you feel is gravity
+19:42 when you are standing on the ground is not because you are being pulled down to the Earth it's because the Earth is
+19:49 accelerating up towards you one of the best ways to experience and understand this is uh to take a scale
+19:58 like to take you know to measure your weight into an elevator you will notice that as the elevator accelerates up your
+20:07 weight will increase likewise if an elevator is going down and you're in the
+20:13 elevator you will get lighter for a bit as the elevator accelerates downward while your mass stays consistent weight
+20:19 is a consequence of accelerating Force it's basically a measurement of how much
+20:25 one thing is pushing on another now I don't want to spend too much time on this concept but I know it can be a
+20:31 difficult one so if this is new to you veritasium has done a great video on
+20:36 this um really thorough explanation and I have also linked to it in the description the reason I want to
+20:43 highlight this concept is because it raises a mind tingling question
+20:48 how is it the Earth is always accelerating outward without getting
+20:53 bigger it's it's just hard to picture so the technical answer or the current
+20:58 answer is with gravity it's causing space to kind of turn in towards the Earth
+21:06 but we're not actually moving it's space that's changed so in order for us to
+21:13 stay still the Earth has to be pushing against us to keep us in place that's
+21:19 how you can start to answer that question how is the earth accelerating without getting bigger so that explanation is mathematically sound but
+21:25 just because the math Works doesn't mean we know why it works conceptually there
+21:31 is a problem here that has always troubled me first there is a big chicken and egg problem
+21:37 Newton's third law states for every action there is an equal and opposite reaction
+21:43 so we know that one of these effects the curve of space time or the acceleration
+21:49 of the Earth has they one of them has to cause the other
+21:54 so which one is it is it the Earth accelerating or is it the curve of space
+22:00 time that's causing the other effect that's an interesting one we're going to get into a little bit later
+22:07 second this is still the only case in nature we have something accelerating but not
+22:14 moving visibly in three-dimensional space yeah yeah I know I said space time is curved
+22:20 curved where misconception number three the speed of light is constant all right
 
+## Misconception 3: "The speed of light is always constant"
+22:27 hold on before you throw tomatoes at the screen hear me out
+22:33 one of the foundations for both general relativity and quantum mechanics is that
+22:38 the speed of light is constant this is also one of the most miscommunicated principles in physics so first of all
+22:45 it's not the speed of light that's constant uh the constant is actually the speed of
+22:52 causality which is a better representation of the c and e equals m c squared it limits
+22:59 speed but it also limits things like vibration voltage or how hot something
+23:04 can get that c is a it's a limit to many things almost any time there's energy C
+23:09 is there as a limit light itself just normal light can actually be slowed
+23:15 down in a variety of ways we know that we can slow it down by shining it through different substances
+23:20 it's more accurate to say that c is the
+23:25 speed limit for light as a matter of fact without it light for all we know could have an infinite speed limit
+23:31 second even C is not constant in all frames of
+23:37 reference in general relativity [Music] okay it's true there is one time one
+23:45 situation one circumstance where we observe C changing and that is
+23:53 when light or for that matter anything travels through a gravitational field
+23:59 many of you have probably seen the videos which explained how light is
+24:04 always observed traveling the same speed regardless of your frame of reference if not I also link to that in the
+24:10 description this however is true for special relativity not general relativity and it's not that these two
+24:18 things conflict with each other it's just that general relativity is covering more circumstances than special
+24:24 relativity especially in regards to gravity so here's how it works
+24:30 let's say I have two spaceships out in space they're not near any gravitational field just enjoying the dark deadly cold
+24:39 soulless void of space now if one spaceship sorry now if one spaceship shines the
+24:47 light at the other spaceship that light is going to travel in a straight line and it's going to go the full speed of C
+24:54 however if we take these two spaceships leave them the same distance apart
+24:59 but now we're going to put Earth's gravitational field between them when the first spaceship shines that light to
+25:06 the frame of reference of the second spaceship that light is going to slow
+25:12 down redshift and bend a little bit as it comes and what that does is it means
+25:19 that the second spaceship is going to see the light from the first spaceship a
+25:24 little farther out than what it actually is and we call that gravitational lensing
+25:31 all right so all three of these misconceptions all three of these ideas are critically important to getting to
+25:37 our next chapter which we're going to now finally talk about The Fifth Dimension
 
+## Chapter 3: The Fifth Dimension
+25:45 [Music] okay now we're gonna take
+25:51 everything that we've covered from the dimensional Concepts along with those weird realities of
+25:58 gravity that we covered with the misconceptions and we're going to put them together to reveal a fifth
+26:05 dimension of physics you'll notice I said A Fifth Dimension not The Fifth
+26:11 Dimension and here's why right now we refer to our four-dimensional universe
+26:17 as three plus one the dimension I am going to argue for
+26:26 is here I am actually adding a fourth spatial Dimension which brings time to
+26:32 number five so since the current three dimensions are X Y and Z we're going to
+26:39 call this four spatial Dimension W to illustrate how gravity can be understood
+26:45 by a four spatial Dimension we are going to revisit our two-dimensional world
+26:50 again let's say we have two circles moving through two-dimensional space at the
 
+## A 2D Example of Extra Dimensional Space
+26:57 same velocity their movement right now is on inertia from a third person view
+27:02 overhead we will notice that one of the circles seems to slow down for a bit
+27:09 and then return to normal speed now the two circles are no longer side
+27:15 by side what happened well from our overhead view there is no
+27:20 answer but if we take this and turn it on its side as we can see from our
+27:27 three-dimensional perspective the circle's 2D world is bending into a
+27:33 third dimension the reason for the change in motion is simply due to the
+27:38 extra distance required by adding a dimension of motion to the circles this
+27:44 Bend would be imperceptible the only way for the circle to be aware of that third
+27:51 dimension is by relative motion from another Observer sound familiar but now
+27:58 I have to point out the Fatal flaw in this analogy because it's the same flaw
+28:04 with the popular bowling ball on a trampoline when I showed you this image you most likely thought of a hill like
+28:11 what you experienced in real life in our experience a hill has resistance on the
+28:17 way up and gives you kind of a boost on the way down it is natural for us to think this way
+28:23 because it's the world we experience it's what we're familiar with however the reason for the change in
+28:30 motion in this analogy is simply due to the extra distance required by adding a
+28:38 dimension of motion now don't get confused with this analogy the hill could be represented as a bump it could
+28:43 be a valley it could be in any direction because the direction is irrelevant there is no direction it's just extra
+28:49 space the problem with the trampoline analogy is that we get stuck on associating it with the concept of
+28:56 gravity it's familiar but It ultimately teaches us nothing because we end up
+29:02 explaining gravity with gravity these are examples of circular reasoning as we
+29:08 move up to our 4D reality what we call gravity is an extremely
 
-### Misconception 2: "We 'fall' towards the Earth"
-19:28
-well that's that's wrong I mean it's what we experience it's what we see but again according to general
-19:35
-relativity and what we've learned about physics it's actually not accurate basically uh what you feel is gravity
-19:42
-when you are standing on the ground is not because you are being pulled down to the Earth it's because the Earth is
-19:49
-accelerating up towards you one of the best ways to experience and understand this is uh to take a scale
-19:58
-like to take you know to measure your weight into an elevator you will notice that as the elevator accelerates up your
-20:07
-weight will increase likewise if an elevator is going down and you're in the
-20:13
-elevator you will get lighter for a bit as the elevator accelerates downward while your mass stays consistent weight
-20:19
-is a consequence of accelerating Force it's basically a measurement of how much
-20:25
-one thing is pushing on another now I don't want to spend too much time on this concept but I know it can be a
-20:31
-difficult one so if this is new to you veritasium has done a great video on
-20:36
-this um really thorough explanation and I have also linked to it in the description the reason I want to
-20:43
-highlight this concept is because it raises a mind tingling question
-20:48
-how is it the Earth is always accelerating outward without getting
-20:53
-bigger it's it's just hard to picture so the technical answer or the current
-20:58
-answer is with gravity it's causing space to kind of turn in towards the Earth
-21:06
-but we're not actually moving it's space that's changed so in order for us to
-21:13
-stay still the Earth has to be pushing against us to keep us in place that's
-21:19
-how you can start to answer that question how is the earth accelerating without getting bigger so that explanation is mathematically sound but
-21:25
-just because the math Works doesn't mean we know why it works conceptually there
-21:31
-is a problem here that has always troubled me first there is a big chicken and egg problem
-21:37
-Newton's third law states for every action there is an equal and opposite reaction
-21:43
-so we know that one of these effects the curve of space time or the acceleration
-21:49
-of the Earth has they one of them has to cause the other
-21:54
-so which one is it is it the Earth accelerating or is it the curve of space
-22:00
-time that's causing the other effect that's an interesting one we're going to get into a little bit later
-22:07
-second this is still the only case in nature we have something accelerating but not
-22:14
-moving visibly in three-dimensional space yeah yeah I know I said space time is curved
-22:20
-curved where misconception number three the speed of light is constant all right
-### Misconception 3: "The speed of light is always constant"
-22:27
-hold on before you throw tomatoes at the screen hear me out
-22:33
-one of the foundations for both general relativity and quantum mechanics is that
-22:38
-the speed of light is constant this is also one of the most miscommunicated principles in physics so first of all
-22:45
-it's not the speed of light that's constant uh the constant is actually the speed of
-22:52
-causality which is a better representation of the c and e equals m c squared it limits
-22:59
-speed but it also limits things like vibration voltage or how hot something
-23:04
-can get that c is a it's a limit to many things almost any time there's energy C
-23:09
-is there as a limit light itself just normal light can actually be slowed
-23:15
-down in a variety of ways we know that we can slow it down by shining it through different substances
-23:20
-it's more accurate to say that c is the
-23:25
-speed limit for light as a matter of fact without it light for all we know could have an infinite speed limit
-23:31
-second even C is not constant in all frames of
-23:37
-reference in general relativity [Music] okay it's true there is one time one
-23:45
-situation one circumstance where we observe C changing and that is
-23:53
-when light or for that matter anything travels through a gravitational field
-23:59
-many of you have probably seen the videos which explained how light is
-24:04
-always observed traveling the same speed regardless of your frame of reference if not I also link to that in the
-24:10
-description this however is true for special relativity not general relativity and it's not that these two
-24:18
-things conflict with each other it's just that general relativity is covering more circumstances than special
-24:24
-relativity especially in regards to gravity so here's how it works
-24:30
-let's say I have two spaceships out in space they're not near any gravitational field just enjoying the dark deadly cold
-24:39
-soulless void of space now if one spaceship sorry now if one spaceship shines the
-24:47
-light at the other spaceship that light is going to travel in a straight line and it's going to go the full speed of C
-24:54
-however if we take these two spaceships leave them the same distance apart
-24:59
-but now we're going to put Earth's gravitational field between them when the first spaceship shines that light to
-25:06
-the frame of reference of the second spaceship that light is going to slow
-25:12
-down redshift and bend a little bit as it comes and what that does is it means
-25:19
-that the second spaceship is going to see the light from the first spaceship a
-25:24
-little farther out than what it actually is and we call that gravitational lensing
-25:31
-all right so all three of these misconceptions all three of these ideas are critically important to getting to
-25:37
-our next chapter which we're going to now finally talk about The Fifth Dimension
-### Chapter 3: The Fifth Dimension
-25:45
-[Music] okay now we're gonna take
-25:51
-everything that we've covered from the dimensional Concepts along with those weird realities of
-25:58
-gravity that we covered with the misconceptions and we're going to put them together to reveal a fifth
-26:05
-dimension of physics you'll notice I said A Fifth Dimension not The Fifth
-26:11
-Dimension and here's why right now we refer to our four-dimensional universe
-26:17
-as three plus one the dimension I am going to argue for
-26:26
-is here I am actually adding a fourth spatial Dimension which brings time to
-26:32
-number five so since the current three dimensions are X Y and Z we're going to
-26:39
-call this four spatial Dimension W to illustrate how gravity can be understood
-26:45
-by a four spatial Dimension we are going to revisit our two-dimensional world
-26:50
-again let's say we have two circles moving through two-dimensional space at the
-### A 2D Example of Extra Dimensional Space
-26:57
-same velocity their movement right now is on inertia from a third person view
-27:02
-overhead we will notice that one of the circles seems to slow down for a bit
-27:09
-and then return to normal speed now the two circles are no longer side
-27:15
-by side what happened well from our overhead view there is no
-27:20
-answer but if we take this and turn it on its side as we can see from our
-27:27
-three-dimensional perspective the circle's 2D world is bending into a
-27:33
-third dimension the reason for the change in motion is simply due to the
-27:38
-extra distance required by adding a dimension of motion to the circles this
-27:44
-Bend would be imperceptible the only way for the circle to be aware of that third
-27:51
-dimension is by relative motion from another Observer sound familiar but now
-27:58
-I have to point out the Fatal flaw in this analogy because it's the same flaw
-28:04
-with the popular bowling ball on a trampoline when I showed you this image you most likely thought of a hill like
-28:11
-what you experienced in real life in our experience a hill has resistance on the
-28:17
-way up and gives you kind of a boost on the way down it is natural for us to think this way
-28:23
-because it's the world we experience it's what we're familiar with however the reason for the change in
-28:30
-motion in this analogy is simply due to the extra distance required by adding a
-28:38
-dimension of motion now don't get confused with this analogy the hill could be represented as a bump it could
-28:43
-be a valley it could be in any direction because the direction is irrelevant there is no direction it's just extra
-28:49
-space the problem with the trampoline analogy is that we get stuck on associating it with the concept of
-28:56
-gravity it's familiar but It ultimately teaches us nothing because we end up
-29:02
-explaining gravity with gravity these are examples of circular reasoning as we
-29:08
-move up to our 4D reality what we call gravity is an extremely
-### Gravity as a 4th Dimension of Space
-29:15
-similar phenomenon an object traveling in a vacuum of space will appear to slow
-29:21
-down upon entering a gravitational field to the perspective of an outside Observer not because it's falling down
-29:30
-into a Vortex not because it's being pulled in by a plane but simply because it's traversing
-29:37
-additional distance in an extra Dimension gravity therefore is best and
-29:43
-most simply explained as a fourth dimension of space objects in a gravitational field slow down to the
-29:51
-perspective of an external Observer because they're actually traveling through more space
-29:57
-I believe this concept has eluded us for so long simply because it is outside of
-30:03
-our experience we live our entire lives in only one frame of reference here on
-30:08
-Earth it's like how a fish in the ocean isn't aware of the ocean until there
-30:15
-they leave it my goal at the end of this chapter is not just to make a case for the fourth
-### A Bowling Ball in a Box of Jello
-30:20
-dimension but to teach you a new way to perceive it for yourself and a new way of looking at the world both of these
-30:27
-goals start with my new analogy for Gravity a bowling ball in a box of jello
-30:34
-when we put the bowling ball into the jello it displaces the jello so remember
-30:41
-all the weird things we covered about gravity in the last chapter gravity is an effect not a force we don't fall down
-30:47
-the Earth pushes up the speed of light or sea can seem to change depending on
-30:52
-your point of reference well all these things make a whole lot more sense when
-30:57
-space is like argelo when an object displaces something uh it could be Jello
-31:02
-water or even air it creates pressure the bowling ball is exerting pressure
-31:09
-outward on the cello and the jello is exerting pressure inward on the Bowling
-31:15
-Ball the jello will also be compressed or denser around the bowling ball than
-31:21
-it is farther away says we can see this analogy lines up
-31:27
-much more with what we're actually seeing with gravity instead of thinking of space time as curved into a Vortex
-31:35
-which again is defining Gravity by gravity fourth dimensional space is
-31:41
-compressed while Fifth Dimension or time still remains constant
-31:48
-it's just that that constant includes not only the three dimensions we're
-31:54
-familiar with of motion but also a fourth it looks like this if we were to create a giant ruler
-### Using 3D Space to Measure the 4th
-32:01
-that stretched all the way from the surface of the Earth to the surface of the Moon and let's say we can turn gravity on and
-32:09
-off okay that ruler will not move when we turn gravity on the ruler is still there
-32:17
-touching the surface of the Earth and touching the surface of the Moon we turn gravity off the ruler is still there the
-32:24
-only difference is with gravity on now it's going to take more energy and more
-32:31
-time to travel again from an outside Observer from the surface of the Earth to the
-32:37
-Moon than it would if the gravity was turned off keep in mind a very important principle here nothing can be measured
-32:45
-without something to compare it to we know something is 12 inches only because
-32:50
-we know how long an inch is we know something takes a minute because
-32:55
-we know how long a second is therefore we only know gravity changes
-33:01
-what we currently call space time because 3D space does not change
-33:08
-so three dimensions of space aren't changing a fourth dimension of space is
-### Killing "Space-Time"
-33:14
-what what I really love about this way of thinking about general relativity is
-33:19
-that we can stop calling it space time um I think that's one of the most confusing parts of this whole thing is
-33:28
-by calling it space time we're just admitting you know time is changing something weird is happening with space
-33:33
-we don't know what with a fourth dimension of space that we acknowledge it can just be space and
-33:41
-time foreign [Music]
-33:47
-it just really simplifies things because it clarifies the nature of time
-33:52
-instead of being wibbly wobbly to being a much more reliable uh constant and it
-33:59
-changes space from having to do weird things like vortexes and stuff that that
-34:06
-you know we continually struggle with to just having a little more room to it so
-### How to Perceive Five Dimensions
-34:13
-how do we how do we become aware to perceive a fourth dimension of space
-34:18
-well the truth is you experience it every day it's just that we happen to call the experience wait
-34:25
-foreign
-34:30
-so I got two balls here sorry two more balls and uh this one's 12 pounds and I got
-34:36
-this one is six pounds now obviously 12 pound weighs more than six pounds but what I'm feeling is I'm feeling the
-34:43
-resistance okay the acceleration or accelerating up pushing against this this pushing back on my hand this
-34:49
-likewise however just like with our elevator analogy if I accelerate this one really fast I
-34:59
-can feel the same amount of resistance on my hand as this one
-35:05
-and that's because the displacement of fourth dimensional space is equivalent to moving in
-35:13
-three-dimensional space either way it's just distance and we experience that
-35:18
-distance or that acceleration either through forcing it through three-dimensional space
-35:24
-or the fact that it's just displacing fourth dimensional space
-### The "Shape" of the 4th Spatial Dimension
-35:32
-let's take another look at the theoretical tesseract which again the best we've been able to
-35:38
-do is to draw a fourth dimensional object by taking a three-dimensional Cube and adding a bunch of lines to it
-35:46
-the the drawing itself illustrates the absurdity of trying to draw extra
-35:52
-Dimensions with the ones we are already familiar with for perspective this would be like a
-36:00
+## Gravity as a 4th Dimension of Space
+29:15 similar phenomenon an object traveling in a vacuum of space will appear to slow
+29:21 down upon entering a gravitational field to the perspective of an outside Observer not because it's falling down
+29:30 into a Vortex not because it's being pulled in by a plane but simply because it's traversing
+29:37 additional distance in an extra Dimension gravity therefore is best and
+29:43 most simply explained as a fourth dimension of space objects in a gravitational field slow down to the
+29:51 perspective of an external Observer because they're actually traveling through more space
+29:57 I believe this concept has eluded us for so long simply because it is outside of
+30:03 our experience we live our entire lives in only one frame of reference here on
+30:08 Earth it's like how a fish in the ocean isn't aware of the ocean until there
+30:15 they leave it my goal at the end of this chapter is not just to make a case for the fourth
+
+## A Bowling Ball in a Box of Jello
+30:20 dimension but to teach you a new way to perceive it for yourself and a new way of looking at the world both of these
+30:27 goals start with my new analogy for Gravity a bowling ball in a box of jello
+30:34 when we put the bowling ball into the jello it displaces the jello so remember
+30:41 all the weird things we covered about gravity in the last chapter gravity is an effect not a force we don't fall down
+30:47 the Earth pushes up the speed of light or sea can seem to change depending on
+30:52 your point of reference well all these things make a whole lot more sense when
+30:57 space is like argelo when an object displaces something uh it could be Jello
+31:02 water or even air it creates pressure the bowling ball is exerting pressure
+31:09 outward on the cello and the jello is exerting pressure inward on the Bowling
+31:15 Ball the jello will also be compressed or denser around the bowling ball than
+31:21 it is farther away says we can see this analogy lines up
+31:27 much more with what we're actually seeing with gravity instead of thinking of space time as curved into a Vortex
+31:35 which again is defining Gravity by gravity fourth dimensional space is
+31:41 compressed while Fifth Dimension or time still remains constant
+31:48 it's just that that constant includes not only the three dimensions we're
+31:54 familiar with of motion but also a fourth it looks like this if we were to create a giant ruler
+
+## Using 3D Space to Measure the 4th
+32:01 that stretched all the way from the surface of the Earth to the surface of the Moon and let's say we can turn gravity on and
+32:09 off okay that ruler will not move when we turn gravity on the ruler is still there
+32:17 touching the surface of the Earth and touching the surface of the Moon we turn gravity off the ruler is still there the
+32:24 only difference is with gravity on now it's going to take more energy and more
+32:31 time to travel again from an outside Observer from the surface of the Earth to the
+32:37 Moon than it would if the gravity was turned off keep in mind a very important principle here nothing can be measured
+32:45 without something to compare it to we know something is 12 inches only because
+32:50 we know how long an inch is we know something takes a minute because
+32:55 we know how long a second is therefore we only know gravity changes
+33:01 what we currently call space time because 3D space does not change
+33:08 so three dimensions of space aren't changing a fourth dimension of space is
+
+## Killing "Space-Time"
+33:14 what what I really love about this way of thinking about general relativity is
+33:19 that we can stop calling it space time um I think that's one of the most confusing parts of this whole thing is
+33:28 by calling it space time we're just admitting you know time is changing something weird is happening with space
+33:33 we don't know what with a fourth dimension of space that we acknowledge it can just be space and
+33:41 time foreign [Music]
+33:47 it just really simplifies things because it clarifies the nature of time
+33:52 instead of being wibbly wobbly to being a much more reliable uh constant and it
+33:59 changes space from having to do weird things like vortexes and stuff that that
+34:06 you know we continually struggle with to just having a little more room to it so
+
+## How to Perceive Five Dimensions
+34:13 how do we how do we become aware to perceive a fourth dimension of space
+34:18 well the truth is you experience it every day it's just that we happen to call the experience wait
+34:25 foreign
+34:30 so I got two balls here sorry two more balls and uh this one's 12 pounds and I got
+34:36 this one is six pounds now obviously 12 pound weighs more than six pounds but what I'm feeling is I'm feeling the
+34:43 resistance okay the acceleration or accelerating up pushing against this this pushing back on my hand this
+34:49 likewise however just like with our elevator analogy if I accelerate this one really fast I
+34:59 can feel the same amount of resistance on my hand as this one
+35:05 and that's because the displacement of fourth dimensional space is equivalent to moving in
+35:13 three-dimensional space either way it's just distance and we experience that
+35:18 distance or that acceleration either through forcing it through three-dimensional space
+35:24 or the fact that it's just displacing fourth dimensional space
+
+## The "Shape" of the 4th Spatial Dimension
+35:32 let's take another look at the theoretical tesseract which again the best we've been able to
+35:38 do is to draw a fourth dimensional object by taking a three-dimensional Cube and adding a bunch of lines to it
+35:46 the the drawing itself illustrates the absurdity of trying to draw extra
+35:52 Dimensions with the ones we are already familiar with for perspective this would be like a
+36:00 
 two-dimensional being drawing a cube like this there is a hint of truth of course in
-36:06
+36:06 
 both of these but the reality is still far away we're never going to understand
-36:12
+36:12 
 extra Dimensions by taking our three-dimensional graphs and just sticking more arrows onto it I'm gonna
-36:20
+36:20 
 go here maybe here there here oh maybe it's here the fourth dimension is not on the graph the fourth dimension is
-36:27
+36:27 
 through the graph just like a 3D extension on a 2d plane
-36:34
+36:34 
 the fourth dimension extends space in a way we can only perceive by relative
-36:39
+36:39 
 time and motion in truth we already know what a tesseract looks like it actually looks
-36:46
+36:46 
 like this this one we have length width height so
-36:53
+36:53 
 three dimensions but it also has weight I mean not much it's wood but it has
-36:58
+36:58 
 weight if it were just a three-dimensional Cube it would have no weight because it's
-37:04
+37:04 
 just three dimensions the only place a three-dimensional Cube exists is in math or in a computer simulation that's why
-37:10
+37:10 
 video games are so weird and full of clipping errors but let's take this for a minute and now
-37:17
+37:17 
 think about it and let's put the theoretical Tesseract right here so Cube
-37:23
+37:23 
 within a cube right the one thing our theoretical Tesseract has right
-37:29
+37:29 
 is that a fourth dimensional Cube can be a different size in three
-37:34
+37:34 
 dimensions than four dimensions that part's correct so is it with this
-37:42
+37:42 
 this Cube takes up a certain size and three-dimensional space
-37:47
+37:47 
 but the amount of fourth dimensional space is slightly bigger than the three-dimensional space that's how it
-37:54
+37:54 
 has gravity that's how it has mass the Earth
-37:59
+37:59 
 the gravity we are experiencing is the fact that it's larger in four dimensions
-38:04
+38:04 
 than it is in three now that I've shown you how we perceive
-38:09
+38:09 
 a fourth dimension and what part it plays in our reality let me take a minute and talk about why this is so
-38:15
+38:15 
 important so up until now I've been reasoning mainly through analogy and
-38:20
+38:20 
 Concepts and I have been doing this because I want this idea to be as accessible as
-38:25
+38:25 
 possible but I also realize that for this to be a scientifically valid concept at some point it has to show
-38:32
+38:32 
 itself in the maths so
-38:37
+38:37 
 let's rewrite general relativity
-### Chapter 4: Rethinking General Relativity
+
+## Chapter 4: Rethinking General Relativity
 38:46
 all right so going all the way back to the beginning this
 38:53
