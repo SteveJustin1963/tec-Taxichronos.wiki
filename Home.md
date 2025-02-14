@@ -534,7 +534,26 @@ in the wake of a devastating terrorist attack on a slow New Orleans ferry, the A
  Project Tic-Toc, a multi-billion dollar government installation buried beneath the desert. They have invented a Time Tunnel, which will allow people to visit anywhere in time and space. https://www.imdb.com/title/tt0060036/
 
 ## The Regular Show
-Mordecai tries to fix his bad kiss with Margaret by using Rigby's time machine, a sphere that takes verbal input then press the button. https://www.imdb.com/title/tt2363416/
+Mordecai tries to fix his bad kiss with Margaret by using Rigby's time machine, a sphere that takes verbal input then press the button. In the *Regular Show* episode **"Bad Kiss"** (Season 3, Episode 20), Mordecai tries to fix a bad kiss with Margaret by using a time machine built by Rigby. The machine is a **large metallic sphere** that activates by **taking verbal input** before pressing a button to travel through time.
+
+### **Plot Summary**
+- Mordecai recalls a moment when he awkwardly kisses Margaret, making her uncomfortable.
+- Wanting to redo the moment, he and Rigby use **Rigby’s time machine** to travel back.
+- The time machine **takes verbal input**, so they say their desired time and press the button.
+- However, things **quickly go wrong**, and they end up traveling **too far back**.
+- Throughout the episode, **multiple versions of Mordecai and Rigby** appear due to their mistakes.
+- A **paradox begins forming** as past and future versions of themselves interact.
+- Eventually, they cause a **time collapse**, forcing them to **escape and destroy the machine**.
+
+### **Time Machine Mechanics**
+- **Verbal Command-Based**: The user states the exact time they want to travel to.
+- **One-Button Activation**: After giving the verbal input, a button must be pressed to initiate travel.
+- **Metallic Sphere Design**: The time machine has a round, enclosed shape.
+- **Dangerous Side Effects**: If misused, it creates **temporal duplicates**, leading to potential paradoxes.
+
+At the end, Mordecai and Rigby **barely escape the chaos**, and the time machine is **destroyed**, preventing any further timeline damage.
+
+https://www.imdb.com/title/tt2363416/
 
 ## Futurama
 - Fry agrees to travel one minute into the future in Farnsworth's new time machine right before a big date with Leela, but they wind up going far into the future with no way to go back in time. https://www.imdb.com/title/tt1630896/
