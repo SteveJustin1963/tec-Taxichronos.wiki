@@ -476,7 +476,7 @@ claiming to be an American military time traveler from 2036 https://en.wikipedia
 
 
 ## Gumby and Professor Kapp 
-has invented a time machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. https://www.imdb.com/title/tt1404994/
+has invented a time capsule machine, and together with Gumby and friends, he goes for a trip to Egypt, 2001. https://www.imdb.com/title/tt1404994/
 
 ## Timeless TV Series[2016–2018] 
 tells the story of a mysterious criminal who steals a secret state-of-the-art time machine, intent on destroying America as we know it by changing the past. The only hope is an unexpected team: a scientist, a soldier and a history professor, who must use the machine's prototype to travel back in time to critical events. While they must make every effort not to affect the past themselves, they must also stay one step ahead of this dangerous fugitive. https://www.imdb.com/title/tt5511582/  
