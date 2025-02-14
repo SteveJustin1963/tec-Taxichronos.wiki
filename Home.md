@@ -503,7 +503,8 @@ Marty McFly:
 Plutonium... wait, are you telling me that this sucker is nuclear?
 
 Dr. Emmett Brown:
-No no no, this sucker's electrical, but it requires a nuclear reaction to generate the 1.21 gigawatts of electricity I need.
+No no no, this sucker's electrical, but it requires a nuclear reaction to generate 
+the 1.21 gigawatts of electricity I need.
 
 Marty McFly:
 Doc, you don't just walk into a store and buy plutonium... did you rip that off?
