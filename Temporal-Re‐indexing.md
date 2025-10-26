@@ -1,3 +1,5 @@
+https://share.google/aimode/SYWd2W6e0j117ZeVO
+
 October 24, 2025
 Here's a fun, fictional guide to building a time machine, inspired by some real scientific concepts and a dash of creative invention
 .
