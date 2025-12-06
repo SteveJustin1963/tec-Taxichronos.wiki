@@ -1,7 +1,7 @@
+daft
 
-
-# need to redo all this its fuill of errors
-It looks like **tec-Taxichronos** is a project that explores **time measurement and relativistic effects** using the **TEC-1** computer, possibly with external sensors like an **ADC** (analog-to-digital converter) and fast timing circuits.
+# **tec-Taxichronos** explores **time measurement and relativistic effects** 
+using the **TEC-1** computer, possibly with external sensors like an **ADC** (analog-to-digital converter) and fast timing circuits.
 
 ## **Summary of Key Ideas in tec-Taxichronos**
 1. **Time Travel Experiments (Hypothetical)**
