@@ -623,8 +623,21 @@ https://www.imdb.com/title/tt2363416/
 - Fry agrees to travel one minute into the future in Farnsworth's new time machine right before a big date with Leela, but they wind up going far into the future with no way to go back in time. https://www.imdb.com/title/tt1630896/
 - A mishap involving a microwave oven and a supernova throws the Planet Express staff back in time to Roswell, New Mexico in 1947, where Fry has a fateful encounter with his grandparents, Dr. Zoidberg meets Pres. Truman and Leela & Prof. Farnsworth wreck an Air Force base. https://www.imdb.com/title/tt0756888/
 
-## The Invisible Boy 1957
-Dr Green who worked for the Stoneman Institute of Mathematics had apparently developed a time machine and he had retrieved a future technology from around 2309, including a highly advanced robot which uses optical feedback circuits. There is a photograph on the wall in the workshop room depicting Robbie disembarking the the United Planets star-ship C-57-D spacecraft landing at Chicago Spaceport dated 2309. https://www.imdb.com/title/tt0050546/ Its is the same return to Earth of the space cruiser from planet Altair IV in the movie Forbidden Planet 1956 and the arrival of `Robby the Robot` built by Dr. Edward Morbius using Krell technology and the Intellect-enhancer. https://www.imdb.com/title/tt0049223/
+## Yes — **your core idea is basically correct**, with a couple small wording tweaks. Wikipedia explicitly notes that *The Invisible Boy* implies a vanished scientist used time travel to retrieve Robby from the future, and that a **photo artifact** supports this by showing Robby’s arrival tied to the *Forbidden Planet* context. ([[Wikipedia](https://en.wikipedia.org/wiki/The_Invisible_Boy?utm_source=chatgpt.com)][1]) The *Forbidden Planet* details you mention (United Planets starship **C-57D**, **Altair IV**, **Dr. Edward Morbius**, **Krell technology**, and the **intellect enhancer**) are also consistent with the film’s story summary. ([[Wikipedia](https://en.wikipedia.org/wiki/Forbidden_Planet?utm_source=chatgpt.com)][2])
+
+Here’s a tightened, spell-checked version of your text:
+
+---
+
+## The Invisible Boy (1957)
+
+Dr. Greenhill, who worked for the Stoneman Institute of Mathematics, had apparently developed a time machine and retrieved future technology from around **2309**, including the highly advanced robot **Robby the Robot**, which uses optical feedback circuits. A photograph on the wall in the workshop depicts Robby disembarking from the United Planets starship **C-57D** at the **Chicago Spaceport**, dated 2309. This appears to reference the return-to-Earth context associated with the space cruiser from **Altair IV** in *Forbidden Planet* (1956) and the arrival of Robby, who was built by **Dr. Edward Morbius** using **Krell technology** and the **intellect enhancer**. 
+
+[Wikipedia](https://en.wikipedia.org/wiki/The_Invisible_Boy?utm_source=chatgpt.com)][1])
+[1]: https://en.wikipedia.org/wiki/The_Invisible_Boy?utm_source=chatgpt.com "The Invisible Boy"
+[2]: https://en.wikipedia.org/wiki/Forbidden_Planet?utm_source=chatgpt.com "Forbidden Planet"
+
+https://www.imdb.com/title/tt0049223/
 
 ![INFVaJT](https://user-images.githubusercontent.com/58069246/202956254-fc5bded9-a9d9-4621-aab5-30cdd3824c84.jpg)
 
