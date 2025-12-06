@@ -1795,8 +1795,7 @@ $R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R + g_{\mu\nu} \Lambda = \frac{8 \pi G}{c^4
 
 **Modification for 5D:**
 
-$R_{AB} - \frac{1}{2} g_{AB} R + g_{AB} \Lambda_5
-= \frac{8\pi G_5}{c^4} T_{AB}$
+$R_{AB} - \frac{1}{2} g_{AB} R + g_{AB} \Lambda_5 = \frac{8\pi G_5}{c^4} T_{AB}$
 
 where:
 
@@ -1812,11 +1811,11 @@ where:
 
 A wormhole solution requires solving the Einstein field equations with an **exotic matter source**:
 
-$ds^2 = -c^2 dt^2
+$ds^2 = -c^2 dt^2$
 
-* \frac{dr^2}{1 - \frac{r_s}{r} - \frac{\rho}{r^2}}
-* r^2 d\Omega^2
-* f(w), dw^2$
+* $\frac{dr^2}{1 - \frac{r_s}{r} - \frac{\rho}{r^2}}$
+* $r^2 d\Omega^2$
+* $f(w), dw^2$
 
 🔹 **Where to Inject Energy?**
 
@@ -1836,9 +1835,7 @@ $ds^2 = -c^2 dt^2
 
 Kaluza-Klein theory unifies gravity and electromagnetism in 5D:
 
-$
-R_{MN} = 0
-$
+$R_{MN} = 0$
 
 which extends to:
 
