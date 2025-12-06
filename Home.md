@@ -430,16 +430,14 @@ I need to punch a stable wormhole." ), technically known as Einstein-Rosen bridg
 4. After following the closed timelike curve, one must then find a way to exit the region of spacetime. See step 2. This may be possible by using a wormhole  or other means of travel.
 
 
+raveler from 2036 
+
 
 ## John Titor 
-claiming to be an American military time traveler from 2036 
 - https://en.wikipedia.org/wiki/John_Titor
-
-## John Titor Overview
-
-* **John Titor** and **TimeTravel_0** were pseudonyms used by an unknown individual who posted online and sent faxes **between 1998 and 2001**.
-* He claimed to be a **U.S. military time traveler from 2036**.
-* Interest in the story grew online, but **failed predictions and inconsistencies** pushed public opinion toward skepticism.
+- **John Titor** and **TimeTravel_0** were pseudonyms used by an unknown individual who posted online and sent faxes **between 1998 and 2001**.
+- He claimed to be a **U.S. military time traveler from 2036**.
+- Interest in the story grew online, but **failed predictions and inconsistencies** pushed public opinion toward skepticism.
 
 ---
 
