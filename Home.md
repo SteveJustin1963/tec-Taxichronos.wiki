@@ -119,12 +119,12 @@ To measure the relativistic effects on time dilation as electrons are accelerate
 
 ## **Expected Observations**
 ```
-| Voltage (kV) | Electron Speed (m/s) | % Speed of Light | Expected Time Dilation |
-|-------------|----------------------|------------------|----------------------|
-| 10kV       | 5.93 × 10⁶             | 1.98%           | 1.0002 sec          |
-| 25kV       | 9.39 × 10⁶             | 3.13%           | 1.0005 sec          |
-| 50kV       | 1.33 × 10⁷             | 4.44%           | 1.001 sec           |
-| 75kV       | 1.63 × 10⁷             | 5.43%           | 1.002 sec           |
+| Voltage (kV)| Electron Speed (m/s)   | % Speed of Light| Expected Time Dilation |
+|-------------|------------------------|-----------------|------------------------|
+| 10kV        | 5.93 × 10⁶             | 1.98%           | 1.0002 sec             |
+| 25kV        | 9.39 × 10⁶             | 3.13%           | 1.0005 sec             |
+| 50kV        | 1.33 × 10⁷             | 4.44%           | 1.001 sec              |
+| 75kV        | 1.63 × 10⁷             | 5.43%           | 1.002 sec              |
 ```
 
 If we push towards **99% speed of light**, time dilation should be around **7 seconds per second**!
