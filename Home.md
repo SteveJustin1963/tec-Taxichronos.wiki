@@ -322,12 +322,12 @@ For **nanosecond-scale time-of-flight measurements**, an oscilloscope with **at 
 
 ## **Recommended Oscilloscope**
 ```
-| Application | Time-of-Flight Scale | Required Bandwidth | Recommended Sampling Rate |
-|------------|--------------------|-------------------|----------------------|
-| Low voltage (< 50kV) | 100 ns | 50 MHz | 500 MSa/s |
-| Medium voltage (50-200kV) | 10 ns | 500 MHz | 5 GSa/s |
-| High voltage (200kV - 1MV) | 1 ns | 1 GHz | 10 GSa/s |
-| Extreme relativistic speeds | 100 ps | 3 GHz | 30 GSa/s |
+| Application            | Time-of-Flight Scale | Required Bandwidth | Recommended Sampling Rate |
+|------------------------|----------------------|--------------------|---------------------------|
+| Low voltage (< 50kV)   | 100 ns               | 50 MHz             | 500 MSa/s                 |
+|Medium voltage(50-200kV)| 10 ns                | 500 MHz            | 5 GSa/s                   |
+|High voltage(200kV-1MV) | 1 ns                 | 1 GHz              | 10 GSa/s                  |
+|Extreme relativistic speeds | 100 ps           | 3 GHz              | 30 GSa/s                  |
 ```
 
 ### **Affordable Lab Options**
