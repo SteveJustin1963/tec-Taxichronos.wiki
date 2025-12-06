@@ -240,12 +240,12 @@ The relativistic effect at **50kV** is **tiny**, but at **higher voltages** (clo
 ## **Step 4: Compare Measured vs. Predicted Times**
 ```
 | Voltage (kV) | Newtonian Time (ns) | Relativistic Time (ns) | Expected Dilation (%) |
-|-------------|----------------------|----------------------|----------------------|
-| 10kV       | 126 ns               | 126.01 ns           | 0.01%               |
-| 50kV       | 75.2 ns               | 75.3 ns             | 0.1%                |
-| 100kV      | 53.2 ns               | 53.4 ns             | 0.4%                |
-| 500kV      | 23.1 ns               | 24.1 ns             | 4.3%                |
-| 1MV        | 16.4 ns               | 18.3 ns             | 11.6%               |
+|--------------|---------------------|------------------------|-----------------------|
+| 10kV         | 126 ns              | 126.01 ns              | 0.01%                 |
+| 50kV         | 75.2 ns             | 75.3 ns                | 0.1%                  |
+| 100kV        | 53.2 ns             | 53.4 ns                | 0.4%                  |
+| 500kV        | 23.1 ns             | 24.1 ns                | 4.3%                  |
+| 1MV          | 16.4 ns             | 18.3 ns                | 11.6%                 |
 ```
 
 - At **low voltages (~50kV)**, the difference is too small to measure.
