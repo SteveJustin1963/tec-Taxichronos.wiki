@@ -208,7 +208,7 @@ f(r) = f(\infty)\sqrt{1-\frac{2GM}{rc^2}}
 ]
 ```
 
-Near Earth for small height differences (\Delta h):
+Near Earth for small height differences $\Delta h$:
 
 ```math
 [
