@@ -447,7 +447,7 @@ If DNA were a special medium for “time waves,” then altering DNA structure s
 
 * It reframes “time” as **not fundamental flow**, but **counted change** (cycles + phase).
 * It makes time dilation feel intuitive: moving/gravity ⇒ **lower observed tick frequency** of any clock.
-* It blocks a common trap: huge Compton frequency ≠ you have access to ultra-tiny time steps like $10^{-52}$ s. That’s not how measurement works.
+* It blocks a common trap: huge Compton frequency ≠ you have access to ultra-tiny time steps like $10^{-52}s$. That’s not how measurement works.
 
 ---
 
