@@ -14,7 +14,7 @@ using the **TEC-1** computer, possibly with external sensors like an **ADC** (an
    - **D-flip-flop sampling method**: Uses a **1 MHz reference clock** and a slightly different frequency (1.0001 MHz) to achieve a **10 Gsps (giga samples per second) "ghetto" sampler**.
 
 3. **Advanced Detectors**
-   - **Counters, Sample and Hold, Lasers** (mentioned but not detailed).
+   - **Counters, Sample and Hold, Lasers** (mentioned but not detailed). 
    - **Electron Beam Experiments**:
      - Electron beams accelerated to high speeds using **high-voltage electron guns**.
      - Theoretical calculations of relativistic time dilation as speed increases.
