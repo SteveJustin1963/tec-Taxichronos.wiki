@@ -389,7 +389,7 @@ f_0=\frac{mc^2}{h}
 
 For macroscopic mass this becomes absurdly large like $10^{51},\text{Hz}$ for 70 kg.
 
-**Implication:** that number does **not** mean your body “ticks” at (10^{51}) cycles/s in a measurable way. It’s a **phase rotation rate** of the quantum wavefunction. Global phase isn’t directly observable; only **phase differences** show up (interference) and **energy differences** show up (spectroscopy/clocks).
+**Implication:** that number does **not** mean your body “ticks” at $10^{51}$ cycles/s in a measurable way. It’s a **phase rotation rate** of the quantum wavefunction. Global phase isn’t directly observable; only **phase differences** show up (interference) and **energy differences** show up (spectroscopy/clocks).
 
 So it *suggests* a deep link between matter, energy, and time, but it does **not** give you a practical “biological super-clock.”
 
