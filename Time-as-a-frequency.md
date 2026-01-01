@@ -308,7 +308,8 @@ If you want a version that is maximally faithful to known physics while keeping 
 
 ```math
 [
-\boxed{\text{Clocks measure time by counting stable oscillations, and relativity/gravity change the rate those oscillations run.}}
+\boxed{\text{Clocks measure time by counting stable oscillations, 
+and relativity/gravity change the rate those oscillations run.}}
 ]
 ```
 
